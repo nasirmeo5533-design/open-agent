@@ -467,6 +467,7 @@
 :root:root body .sv-issues li { display: flex; gap: 10px; align-items: center; color: var(--oa-purple-3); font-weight: 500; }
 :root:root body .sv-issues i { color: #1EAD55; }
 :root:root body .sv-promise-wrap { position: relative; padding-bottom: 120px; }
+:root:root body .sv-promise { z-index: 2; }
 :root:root body .sv-promise {
   position: absolute; left: 10%; right: -4%; bottom: 0;
   background: var(--oa-hero); color: rgba(255, 255, 255, .9);
