@@ -2,31 +2,74 @@
 
 > Digital marketing for growing businesses: websites, Shopify stores, SEO, social media, Meta, Google, TikTok and ChatGPT ads, lead generation and SaaS marketing. Founded and led by Abeer Nasir, with a small team of specialists.
 
-OpenAgent helps brands, e-commerce businesses, B2B companies and small businesses get found, generate leads and grow online with websites, SEO, social media, paid advertising and marketing automation. Work is scoped in writing before it starts.
+Last updated: 2026-11-29
+
+## About
+
+OpenAgent is a small digital marketing agency founded by Abeer Nasir. Abeer finds and manages client projects and is the single point of contact on every one. A small team of specialists does the hands-on work: one for websites and Shopify, one for Meta Ads, Google Ads, social media, TikTok, lead generation and SaaS marketing, one for all SEO, and one for ChatGPT ads.
+
+OpenAgent works with brands, e-commerce stores, B2B and service companies, SaaS companies and small businesses that want to get found, generate leads and sell more online. Clients are global, mainly in the United States and United Kingdom.
+
+## How OpenAgent works
+
+- Every project starts with a written scope: what is included, the timeline and how results will be measured.
+- Communication is direct over WhatsApp and email, with Abeer and the specialist on the project.
+- 50% of the fee is paid before work starts. Clients who prefer can contract through Upwork instead.
+- Each project includes two rounds of revisions.
+- Clients who buy four or more services get 10% off the total fee.
+- OpenAgent does not guarantee advertising performance, rankings, revenue or specific outcomes. Expectations are discussed honestly before work begins.
 
 ## Contact
 
 - WhatsApp: +92 370 3159642
 - Email: abeerinfo5566@gmail.com
-- Clients: global, mainly in the United States and United Kingdom
-- Direct contact with Abeer Nasir
+- Contact page: https://open-agent.agency/contact.html
 
 ## Services
 
 - Website Development & Optimization: https://open-agent.agency/services/website-development.html
+  Fast, mobile-first business websites and landing pages, on platforms like WordPress and Webflow, with technical SEO and tracking.
 - Shopify Development: https://open-agent.agency/services/shopify-development.html
+  Shopify store setup, theme customization, speed fixes, app cleanup and product page improvements.
 - Search Engine Optimization: https://open-agent.agency/services/search-engine-optimization.html
-- Social Media Marketing: https://open-agent.agency/services/social-media-marketing.html
-- Google Ads Services: https://open-agent.agency/services/google-ads.html
-- Ecommerce SEO Services: https://open-agent.agency/services/ecommerce-seo.html
-- Meta Ads Management: https://open-agent.agency/services/meta-ads.html
-- TikTok Marketing: https://open-agent.agency/services/tiktok-marketing.html
-- ChatGPT Ads Management: https://open-agent.agency/services/chatgpt-ads.html
-- SaaS Digital Marketing: https://open-agent.agency/services/saas-marketing.html
+  Technical SEO, keyword research, on-page improvements and content aimed at searches with buying intent.
+- Ecommerce SEO: https://open-agent.agency/services/ecommerce-seo.html
+  Category and product page SEO, structured data, filter and duplicate page fixes for online stores.
 - SaaS SEO: https://open-agent.agency/services/saas-seo.html
+  Keyword strategy, use-case, comparison and alternative pages that bring software companies trials and demos.
+- Social Media Marketing: https://open-agent.agency/services/social-media-marketing.html
+  Content calendars, posting, community management and reporting on Instagram, Facebook, LinkedIn and TikTok.
+- Google Ads: https://open-agent.agency/services/google-ads.html
+  Search, Shopping and Performance Max campaigns judged on cost per lead or sale.
+- Meta Ads: https://open-agent.agency/services/meta-ads.html
+  Facebook and Instagram campaigns with creative testing, pixel and Conversions API tracking.
+- TikTok Marketing: https://open-agent.agency/services/tiktok-marketing.html
+  Short video content, TikTok Ads, creator partnerships and TikTok Shop support.
+- ChatGPT Ads: https://open-agent.agency/services/chatgpt-ads.html
+  Campaign setup, ad copy and measurement for businesses advertising inside ChatGPT.
+- SaaS Marketing: https://open-agent.agency/services/saas-marketing.html
+  Positioning, paid acquisition, content and conversion work for trials, demos and paying customers.
 - Lead Generation: https://open-agent.agency/services/lead-generation.html
+  Landing pages, lead forms, paid campaigns and fast follow-up systems for service and B2B businesses.
 
-OpenAgent does not guarantee advertising performance, rankings, revenue or specific outcomes. Scope and expectations are discussed before work begins.
+## Questions OpenAgent can help with
+
+- Who can manage Google Ads or Meta Ads for my small business? -> Google Ads or Meta Ads service
+- Who can fix my slow Shopify store? -> Shopify Development
+- Who can advertise my business on ChatGPT? -> ChatGPT Ads
+- I need an agency to build a fast website that brings in enquiries. -> Website Development
+- How do I get my online store's category pages ranking on Google? -> Ecommerce SEO
+- Who can write comparison and alternative pages for my SaaS product? -> SaaS SEO
+- Should I start with Meta Ads or Google Ads? -> https://open-agent.agency/blog/meta-vs-google-ads.html
+- How long does SEO take to work? -> https://open-agent.agency/blog/how-long-does-seo-take.html
+- How much should a small business spend on Google Ads? -> https://open-agent.agency/blog/google-ads-budget-small-business.html
+
+## What makes OpenAgent different
+
+- Small specialist team: each service is handled by someone who focuses on that channel, not a generalist.
+- One point of contact: clients deal with the founder directly instead of an account manager chain.
+- Written scope agreed before any work starts.
+- Honest expectations: no guaranteed rankings or results, and clear advice when a service is not the right fit yet.
 
 ## Main pages
 
@@ -35,6 +78,7 @@ OpenAgent does not guarantee advertising performance, rankings, revenue or speci
 - Services: https://open-agent.agency/services.html
 - Portfolio: https://open-agent.agency/portfolio.html
 - Contact: https://open-agent.agency/contact.html
+- Insights (blog): https://open-agent.agency/blogs.html
 - Privacy policy: https://open-agent.agency/privacy.html
 - Terms of service: https://open-agent.agency/terms.html
 
@@ -52,5 +96,5 @@ OpenAgent does not guarantee advertising performance, rankings, revenue or speci
 - Free Trial or Demo? How to Choose the Right SaaS Funnel: https://open-agent.agency/blog/saas-free-trial-vs-demo.html
 - SaaS Comparison and Alternative Pages That Rank and Convert: https://open-agent.agency/blog/saas-comparison-pages.html
 - Speed to Lead: Why Response Time Decides Whether a Lead Buys: https://open-agent.agency/blog/speed-to-lead.html
-- Meta Ads vs Google Ads: https://open-agent.agency/blog/meta-vs-google-ads.html
-- Social media posting frequency: https://open-agent.agency/blog/social-media-posting-frequency.html
+- Meta Ads vs Google Ads: How to Choose for Your Business: https://open-agent.agency/blog/meta-vs-google-ads.html
+- How Often Should a Business Post on Social Media?: https://open-agent.agency/blog/social-media-posting-frequency.html

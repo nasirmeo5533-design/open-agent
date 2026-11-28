@@ -22,6 +22,14 @@ SITE = "https://open-agent.agency"
 TEMPLATE = "blog/social-media-posting-frequency.html"
 PUBLISHED = "2026-11-28"
 PUBLISHED_TEXT = "November 28, 2026"
+UPDATED = "2026-11-29"
+UPDATED_TEXT = "November 29, 2026"
+ORG_SAMEAS = [
+    "https://www.facebook.com/profile.php?id=61572143246804",
+    "https://www.instagram.com/growthbot_02/",
+    "https://www.linkedin.com/in/abeer-nasir-3052b628a/",
+    "https://x.com/Abeergrowth",
+]
 WA = "923703159642"
 
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -159,12 +167,15 @@ def page(a, shell):
 
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "url": f"{SITE}/",
-         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png"},
+         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS},
+        {"@type": "Person", "@id": f"{SITE}/#abeer-nasir", "name": "Abeer Nasir", "jobTitle": "Founder",
+         "url": f"{SITE}/about.html", "worksFor": {"@id": f"{SITE}/#organization"},
+         "sameAs": ["https://www.linkedin.com/in/abeer-nasir-3052b628a/", "https://x.com/Abeergrowth"]},
         {"@type": "Article", "@id": f"{url}#article", "headline": title, "description": a["description"],
-         "image": [f"{SITE}/{og}"], "author": {"@id": f"{SITE}/#organization"},
+         "image": [f"{SITE}/{og}"], "author": {"@id": f"{SITE}/#abeer-nasir"},
          "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": url,
          "keywords": a["keyword"], "about": svc["name"],
-         "datePublished": PUBLISHED, "dateModified": PUBLISHED},
+         "datePublished": PUBLISHED, "dateModified": UPDATED},
         {"@type": "FAQPage", "@id": f"{url}#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(ans)}}
             for q, ans in a["faqs"]]},
@@ -197,6 +208,7 @@ def page(a, shell):
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="OpenAgent">
 <meta property="article:published_time" content="{PUBLISHED}">
+<meta property="article:modified_time" content="{UPDATED}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(title)}">
 <meta name="twitter:description" content="{e(a["description"])}">
@@ -208,9 +220,9 @@ def page(a, shell):
 <article class="post">
   <div class="wrap post-inner">
     <a class="post-back" href="../blogs.html"><i class="fa-solid fa-arrow-left"></i> Back to Blog</a>
-    <div class="post-meta"><span><i class="fa-solid fa-calendar" aria-hidden="true"></i> <time datetime="{PUBLISHED}">{PUBLISHED_TEXT}</time></span><span class="cat-tag">{e(a["category"])}</span></div>
+    <div class="post-meta"><span><i class="fa-solid fa-calendar" aria-hidden="true"></i> <time datetime="{PUBLISHED}">{PUBLISHED_TEXT}</time></span><span>Updated <time datetime="{UPDATED}">{UPDATED_TEXT}</time></span><span class="cat-tag">{e(a["category"])}</span></div>
     <h1>{inline(title)}</h1>
-    <p class="post-byline">By the OpenAgent team</p>
+    <p class="post-byline">By <a href="../about.html">Abeer Nasir</a>, Founder of OpenAgent</p>
 
     <figure class="post-hero"><img src="../{hero}" alt="{e(a["image_alt"])}" loading="eager" width="{hw}" height="{hh}"></figure>
 

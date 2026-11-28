@@ -24,6 +24,12 @@ TOOLS = [("meta.webp", "Meta"), ("google-ads.webp", "Google Ads"), ("google-anal
          ("search-console.webp", "Google Search Console"), ("semrush.webp", "SEMrush"), ("chatgpt.webp", "ChatGPT"),
          ("claude.webp", "Claude"), ("gemini.webp", "Google Gemini"), ("n8n.webp", "n8n"), ("zapier.webp", "Zapier")]
 CSS_VER = "20261129a"
+ORG_SAMEAS = [
+    "https://x.com/Abeergrowth",
+    "https://www.facebook.com/profile.php?id=61572143246804",
+    "https://www.instagram.com/growthbot_02/",
+    "https://www.linkedin.com/in/abeer-nasir-3052b628a/",
+]
 PORTFOLIO_SLUGS = {"meta-ads", "social-media-marketing"}
 READING = {
     "website-development": [('How Much Does a Small Business Website Cost? What You Are Actually Paying For', 'small-business-website-cost.html')],
@@ -121,7 +127,7 @@ def page(s):
               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faq"]]}
     svc_ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "url": f"{SITE}/",
-         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png"},
+         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS},
         {"@type": "Service", "name": name, "serviceType": name, "url": url, "provider": {"@id": f"{SITE}/#organization"},
          "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Country", "name": "United Kingdom"}, {"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "Australia"}, {"@type": "Place", "name": "Europe"}], "description": s["desc"]}]}
     bc_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -188,6 +194,13 @@ def page(s):
 
 <section class="sv-logos" aria-label="Tools I work with">
   <div class="wrap"><div class="sv-logos-row">{logos}</div></div>
+</section>
+
+<section class="section sv-answer" aria-labelledby="sv-answer-h">
+  <div class="wrap" style="max-width:820px">
+    <h2 id="sv-answer-h" class="rv">{text(s["answer"][0])}</h2>
+    {"".join(f'<p class="rv">{text(x)}</p>' for x in s["answer"][1])}
+  </div>
 </section>
 
 <section class="section sv-problem">
