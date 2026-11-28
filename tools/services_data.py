@@ -607,7 +607,7 @@ IMAGES = {
             "h": 675
         },
         "problem": {
-            "alt": "Chat bubbles on a translucent screen",
+            "alt": "Smartphone open on the ChatGPT app asking what it can help with",
             "w": 1200,
             "h": 675
         },
