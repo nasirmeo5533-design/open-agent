@@ -168,11 +168,8 @@ def page(a, shell):
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "url": f"{SITE}/",
          "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS},
-        {"@type": "Person", "@id": f"{SITE}/#abeer-nasir", "name": "Abeer Nasir", "jobTitle": "Founder",
-         "url": f"{SITE}/about.html", "worksFor": {"@id": f"{SITE}/#organization"},
-         "sameAs": ["https://www.linkedin.com/in/abeer-nasir-3052b628a/", "https://x.com/Abeergrowth"]},
         {"@type": "Article", "@id": f"{url}#article", "headline": title, "description": a["description"],
-         "image": [f"{SITE}/{og}"], "author": {"@id": f"{SITE}/#abeer-nasir"},
+         "image": [f"{SITE}/{og}"], "author": {"@id": f"{SITE}/#organization"},
          "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": url,
          "keywords": a["keyword"], "about": svc["name"],
          "datePublished": PUBLISHED, "dateModified": UPDATED},
@@ -222,7 +219,7 @@ def page(a, shell):
     <a class="post-back" href="../blogs.html"><i class="fa-solid fa-arrow-left"></i> Back to Blog</a>
     <div class="post-meta"><span><i class="fa-solid fa-calendar" aria-hidden="true"></i> <time datetime="{PUBLISHED}">{PUBLISHED_TEXT}</time></span><span>Updated <time datetime="{UPDATED}">{UPDATED_TEXT}</time></span><span class="cat-tag">{e(a["category"])}</span></div>
     <h1>{inline(title)}</h1>
-    <p class="post-byline">By <a href="../about.html">Abeer Nasir</a>, Founder of OpenAgent</p>
+    <p class="post-byline">By the OpenAgent team</p>
 
     <figure class="post-hero"><img src="../{hero}" alt="{e(a["image_alt"])}" loading="eager" width="{hw}" height="{hh}"></figure>
 
