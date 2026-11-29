@@ -115,7 +115,7 @@ def page(s):
     why = [(ic, t, d.format(short=s["short"])) for ic, t, d in GENERIC_WHY]
     # Only services the portfolio actually shows results for link to it.
     if s["slug"] in PORTFOLIO_SLUGS:
-        second_cta = '<a href="../portfolio.html" class="btn btn-ghost btn-lg">See My Work</a>'
+        second_cta = '<a href="../portfolio.html" class="btn btn-ghost btn-lg">See Our Work</a>'
     else:
         second_cta = '<a href="#faq" class="btn btn-ghost btn-lg">Read the FAQ</a>'
     # Articles that answer questions buyers of this service ask (internal links both ways).
@@ -192,7 +192,7 @@ def page(s):
   </div>
 </section>
 
-<section class="sv-logos" aria-label="Tools I work with">
+<section class="sv-logos" aria-label="Tools we work with">
   <div class="wrap"><div class="sv-logos-row">{logos}</div></div>
 </section>
 
@@ -210,7 +210,7 @@ def page(s):
       <p class="sv-sub">{text(s["problem_sub"])}</p>
       <p>{text(s["problem_p"])}</p>
       <a href="../contact.html" class="btn btn-primary">Book a Free Strategy Call</a>
-      <h3 class="sv-issues-h">Common Issues I Fix:</h3>
+      <h3 class="sv-issues-h">Common Issues We Fix:</h3>
       <ul class="sv-issues">{issues}</ul>
     </div>
     <div class="sv-promise-wrap rv" data-delay="1">
@@ -237,7 +237,7 @@ def page(s):
 <section class="section tint sv-industries">
   <div class="wrap sv-ind-grid">
     <div class="sv-ind-copy rv">
-      <h2>Industries I Work With</h2>
+      <h2>Industries We Work With</h2>
       <p>Whether you're just starting or ready to scale, {text(s["short"])} is planned around your niche, your audience and your goals.</p>
       <a href="../contact.html" class="btn btn-primary">Contact Now</a>
     </div>
