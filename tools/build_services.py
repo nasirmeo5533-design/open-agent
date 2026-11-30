@@ -23,7 +23,7 @@ WA = "https://wa.me/923703159642"
 TOOLS = [("meta.webp", "Meta"), ("google-ads.webp", "Google Ads"), ("google-analytics.webp", "Google Analytics"),
          ("search-console.webp", "Google Search Console"), ("semrush.webp", "SEMrush"), ("chatgpt.webp", "ChatGPT"),
          ("claude.webp", "Claude"), ("gemini.webp", "Google Gemini"), ("n8n.webp", "n8n"), ("zapier.webp", "Zapier")]
-CSS_VER = "20261130d"
+CSS_VER = "20261130e"
 ORG_SAMEAS = [
     "https://x.com/Abeergrowth",
     "https://www.facebook.com/profile.php?id=61572143246804",
@@ -96,6 +96,27 @@ def refresh_lists(src, prefix):
     return src
 
 
+# Hero videos (vertical 9:16) shown instead of the hero photo; files live in assets/video/.
+HERO_VIDEO = {
+    "website-development": {
+        "src": "website-development.mp4",
+        "poster": "website-development-poster.webp",
+        "w": 720, "h": 1280, "duration": "PT30S", "upload": "2026-11-30",
+        "name": "Website Development at OpenAgent: built in 4 moves",
+        "label": "30-second video: how OpenAgent builds your website in four steps: plan, design, build and launch",
+        "desc": "How OpenAgent builds a business website in four steps: plan, design, build and launch, with a written scope before any work starts.",
+    },
+}
+
+
+def hero_video(slug):
+    v = HERO_VIDEO[slug]
+    return (f'<figure class="sv-media sv-media--video" data-img-slot="hero">'
+            f'<video src="../assets/video/{v["src"]}" poster="../assets/video/{v["poster"]}" '
+            f'width="{v["w"]}" height="{v["h"]}" autoplay muted loop playsinline controls '
+            f'controlslist="nodownload" preload="auto" aria-label="{esc(v["label"])}"></video></figure>')
+
+
 def media(icon, label, extra="", slug=None):
     # Photo from IMAGES when there is one; otherwise an icon placeholder.
     img = IMAGES.get(slug, {}).get(label) if slug else None
@@ -131,6 +152,13 @@ def page(s):
          "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS},
         {"@type": "Service", "name": name, "serviceType": name, "url": url, "provider": {"@id": f"{SITE}/#organization"},
          "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Country", "name": "United Kingdom"}, {"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "Australia"}, {"@type": "Place", "name": "Europe"}], "description": s["desc"]}]}
+    if slug in HERO_VIDEO:
+        v = HERO_VIDEO[slug]
+        svc_ld["@graph"].append({"@type": "VideoObject", "name": v["name"], "description": v["desc"],
+                                 "thumbnailUrl": f"{SITE}/assets/video/{v['poster']}",
+                                 "contentUrl": f"{SITE}/assets/video/{v['src']}",
+                                 "uploadDate": v["upload"], "duration": v["duration"],
+                                 "publisher": {"@id": f"{SITE}/#organization"}})
     bc_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
         {"@type": "ListItem", "position": 2, "name": "Services", "item": f"{SITE}/services.html"},
@@ -192,7 +220,7 @@ def page(s):
         <li><i class="fa-solid fa-check" aria-hidden="true"></i> Global clients</li>
       </ul>
     </div>
-    {media(s["icon"], "hero", "sv-media--hero", slug)}
+    {hero_video(slug) if slug in HERO_VIDEO else media(s["icon"], "hero", "sv-media--hero", slug)}
   </div>
 </section>
 
