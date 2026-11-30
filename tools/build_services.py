@@ -106,6 +106,14 @@ HERO_VIDEO = {
         "label": "30-second video: how OpenAgent builds your website in four steps: plan, design, build and launch",
         "desc": "How OpenAgent builds a business website in four steps: plan, design, build and launch, with a written scope before any work starts.",
     },
+    "meta-ads": {
+        "src": "meta-ads.mp4",
+        "poster": "meta-ads-poster.webp",
+        "w": 720, "h": 1280, "duration": "PT30S", "upload": "2026-11-30",
+        "name": "Meta Ads at OpenAgent: track, create, test and report",
+        "label": "30-second video: how OpenAgent runs Meta Ads in four steps: track, create, test and report",
+        "desc": "How OpenAgent runs Facebook and Instagram ads in four steps: tracking with Pixel and Conversions API, scroll-stopping creatives, testing offers and clear reporting.",
+    },
 }
 
 
