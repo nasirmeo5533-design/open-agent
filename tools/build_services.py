@@ -29,6 +29,7 @@ ORG_SAMEAS = [
     "https://www.facebook.com/profile.php?id=61572143246804",
     "https://www.instagram.com/growthbot_02/",
     "https://www.linkedin.com/in/abeer-nasir-3052b628a/",
+    "https://www.linkedin.com/company/openagent.agency/",
 ]
 PORTFOLIO_SLUGS = {"meta-ads", "social-media-marketing"}
 READING = {

@@ -29,6 +29,7 @@ ORG_SAMEAS = [
     "https://www.instagram.com/growthbot_02/",
     "https://www.linkedin.com/in/abeer-nasir-3052b628a/",
     "https://x.com/Abeergrowth",
+    "https://www.linkedin.com/company/openagent.agency/",
 ]
 WA = "923703159642"
 
