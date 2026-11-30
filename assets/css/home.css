@@ -1098,7 +1098,8 @@
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1080px) {
+  /* same switch point as the other pages (style.css / theme.css) */
   .nav {
     display: none;
   }
@@ -1108,7 +1109,9 @@
     align-items: center;
     justify-content: center;
   }
+}
 
+@media (max-width: 900px) {
   .grid-3,
   .grid-2 {
     grid-template-columns: minmax(0, 1fr);
