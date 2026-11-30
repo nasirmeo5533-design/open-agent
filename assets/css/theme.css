@@ -676,3 +676,21 @@
 :root:root body .post-faq-item { border: 1px solid #E3E3E3; border-radius: var(--oa-radius, 12px); padding: 18px 20px; margin: 0 0 14px; background: #fff; }
 :root:root body .post-faq-item h3 { margin: 0 0 8px; font-size: 1.05rem; }
 :root:root body .post-faq-item p { margin: 0; }
+
+/* ---------- UI/UX pass 2026-11-30 ---------- */
+/* optional form fields */
+:root:root body .opt { font-weight: 400; opacity: .65; font-size: .85em; }
+/* keep footer text clear of the floating WhatsApp button */
+:root:root body .footer-bottom { padding-right: 84px; }
+@media (max-width: 640px) {
+  :root:root body .footer-bottom { padding-right: 0; padding-bottom: 84px; }
+}
+/* service hero on phones: two buttons, "Read the FAQ" becomes a text link below them */
+@media (max-width: 560px) {
+  :root:root body .sv-hero .sv-actions a.btn.btn-ghost:not(.header-actions .btn),
+  :root:root body .sv-hero .sv-actions a.btn.btn-ghost:not(.header-actions .btn):hover {
+    order: 3; width: auto !important; margin: 0 auto; padding: 6px 4px !important; min-height: 0 !important;
+    background: transparent !important; border: 0 !important; box-shadow: none !important;
+    color: #fff !important; text-decoration: underline; text-underline-offset: 4px; font-size: .95rem !important;
+  }
+}
