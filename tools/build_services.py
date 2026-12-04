@@ -114,6 +114,22 @@ HERO_VIDEO = {
         "label": "30-second video: how OpenAgent runs Meta Ads in four steps: track, create, test and report",
         "desc": "How OpenAgent runs Facebook and Instagram ads in four steps: tracking with Pixel and Conversions API, scroll-stopping creatives, testing offers and clear reporting.",
     },
+    "search-engine-optimization": {
+        "src": "search-engine-optimization.mp4",
+        "poster": "search-engine-optimization-poster.webp",
+        "w": 720, "h": 1280, "duration": "PT30S", "upload": "2026-12-04",
+        "name": "SEO at OpenAgent: audit, fix, content and report",
+        "label": "30-second video: how OpenAgent does SEO in four steps: audit, fix, content and report",
+        "desc": "How OpenAgent does SEO in four steps: a site audit, technical fixes, keyword-led content and plain monthly reporting, with realistic timelines set upfront.",
+    },
+    "google-ads": {
+        "src": "google-ads.mp4",
+        "poster": "google-ads-poster.webp",
+        "w": 720, "h": 1280, "duration": "PT30S", "upload": "2026-12-04",
+        "name": "Google Ads at OpenAgent: research, build, track and optimize",
+        "label": "30-second video: how OpenAgent runs Google Ads in four steps: research, build, track and optimize",
+        "desc": "How OpenAgent runs Google Ads in four steps: buying-intent and negative keywords, ads that match the search, conversion tracking before spend and regular optimization.",
+    },
 }
 
 
