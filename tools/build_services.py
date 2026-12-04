@@ -122,6 +122,22 @@ HERO_VIDEO = {
         "label": "30-second video: how OpenAgent does SEO in four steps: audit, fix, content and report",
         "desc": "How OpenAgent does SEO in four steps: a site audit, technical fixes, keyword-led content and plain monthly reporting, with realistic timelines set upfront.",
     },
+    "shopify-development": {
+        "src": "shopify-development.mp4",
+        "poster": "shopify-development-poster.webp",
+        "w": 720, "h": 1280, "duration": "PT43S", "upload": "2026-12-05",
+        "name": "Shopify at OpenAgent: stores built to sell",
+        "label": "43-second video with voiceover: how OpenAgent improves a Shopify store, from a written scope to product pages, speed and tracking",
+        "desc": "How OpenAgent improves Shopify stores: a written scope, product pages that answer buyers' questions, app and theme cleanup for speed, tracking and pixels, and a plain list of what changed.",
+    },
+    "social-media-marketing": {
+        "src": "social-media-marketing.mp4",
+        "poster": "social-media-marketing-poster.webp",
+        "w": 720, "h": 1280, "duration": "PT38S", "upload": "2026-12-05",
+        "name": "Social media at OpenAgent: posting with a plan",
+        "label": "38-second video with voiceover: how OpenAgent runs social media, from a monthly content calendar to replies and monthly reports",
+        "desc": "How OpenAgent runs social media: a monthly content calendar around your offers, posts with one clear job, reels for each platform, replies to comments and messages, and a monthly report.",
+    },
     "ecommerce-seo": None,  # same SEO video, filled in below
     "saas-seo": None,
     "google-ads": {
