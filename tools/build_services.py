@@ -122,6 +122,8 @@ HERO_VIDEO = {
         "label": "30-second video: how OpenAgent does SEO in four steps: audit, fix, content and report",
         "desc": "How OpenAgent does SEO in four steps: a site audit, technical fixes, keyword-led content and plain monthly reporting, with realistic timelines set upfront.",
     },
+    "ecommerce-seo": None,  # same SEO video, filled in below
+    "saas-seo": None,
     "google-ads": {
         "src": "google-ads.mp4",
         "poster": "google-ads-poster.webp",
@@ -131,6 +133,12 @@ HERO_VIDEO = {
         "desc": "How OpenAgent runs Google Ads in four steps: buying-intent and negative keywords, ads that match the search, conversion tracking before spend and regular optimization.",
     },
 }
+
+# E-commerce SEO and SaaS SEO reuse the SEO video.
+for _s in ("ecommerce-seo", "saas-seo"):
+    HERO_VIDEO[_s] = HERO_VIDEO["search-engine-optimization"]
+# SaaS Marketing reuses the Google Ads video.
+HERO_VIDEO["saas-marketing"] = HERO_VIDEO["google-ads"]
 
 
 def hero_video(slug):
