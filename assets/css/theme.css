@@ -5,6 +5,9 @@
    Selectors start with :root:root body so they outrank the older layers,
    including their !important rules.
    ========================================================================== */
+/* Arial scaled to Poppins' metrics, so text keeps its size and line height when Poppins arrives
+   (stops the layout shift from the font swap). */
+@font-face { font-family: 'Poppins Fallback'; src: local('Arial'), local('ArialMT'); ascent-override: 93.62%; descent-override: 31.21%; line-gap-override: 8.92%; size-adjust: 112.16%; }
 :root {
   --oa-purple: #2E0061;
   --oa-purple-2: #370073;
@@ -36,13 +39,13 @@
   --indigo-light: var(--oa-purple-soft);
   --indigo-soft: var(--oa-band);
   --radius-btn: var(--oa-radius);
-  --ff-heading: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ff-heading: 'Poppins', 'Poppins Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 /* ---------- Base type ---------- */
-:root:root body { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--oa-text); background: #fff; }
+:root:root body { font-family: 'Poppins', 'Poppins Fallback', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--oa-text); background: #fff; }
 :root:root body p { color: inherit; }
-:root:root body :is(h1, h2, h3, h4) { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--oa-purple); letter-spacing: -0.02em; }
+:root:root body :is(h1, h2, h3, h4) { font-family: 'Poppins', 'Poppins Fallback', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--oa-purple); letter-spacing: -0.02em; }
 :root:root body h1 { font-weight: 700; }
 :root:root body :is(h2, h3) { font-weight: 600; }
 :root:root body a:focus-visible,
