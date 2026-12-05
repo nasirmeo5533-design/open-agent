@@ -702,3 +702,12 @@
 @media (max-width: 860px) {
   :root:root body .sv-media--video { max-width: 320px; }
 }
+
+/* Tap targets (WCAG 2.5.8): grow the hit area of the logo and footer contact links to at least
+   24px without moving anything (padding offset by an equal negative margin). */
+:root:root body a.brand { padding-block: 2px; margin-block: -2px; }
+:root:root body .footer .contact-list a { display: inline-block; padding-block: 2px; margin-block: -2px; }
+/* Icons whose own background is a badge (yellow circle): keep the element unmasked and draw
+   the glyph in ::before. --fa and --fa-w come from icons.css. */
+:root:root body :is(.sv-trust, .check-list) :is(.fa-solid, .fa-regular, .fa-brands) { -webkit-mask: none; mask: none; }
+:root:root body :is(.sv-trust, .check-list) :is(.fa-solid, .fa-regular, .fa-brands)::before { content: ""; display: inline-block; vertical-align: top; width: var(--fa-w, 1em); height: 1em; background-color: currentColor; -webkit-mask: var(--fa) center/contain no-repeat; mask: var(--fa) center/contain no-repeat; }

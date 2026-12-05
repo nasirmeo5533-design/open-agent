@@ -23,7 +23,7 @@ WA = "https://wa.me/923703159642"
 TOOLS = [("meta.webp", "Meta"), ("google-ads.webp", "Google Ads"), ("google-analytics.webp", "Google Analytics"),
          ("search-console.webp", "Google Search Console"), ("semrush.webp", "SEMrush"), ("chatgpt.webp", "ChatGPT"),
          ("claude.webp", "Claude"), ("gemini.webp", "Google Gemini"), ("n8n.webp", "n8n"), ("zapier.webp", "Zapier")]
-CSS_VER = "20261130e"
+CSS_VER = "20261205a"
 ORG_SAMEAS = [
     "https://x.com/Abeergrowth",
     "https://www.facebook.com/profile.php?id=61572143246804",
@@ -46,6 +46,24 @@ READING = {
     "saas-seo": [('SaaS Comparison and Alternative Pages That Rank and Convert', 'saas-comparison-pages.html'), ('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html')],
     "lead-generation": [('Speed to Lead: Why Response Time Decides Whether a Lead Buys', 'speed-to-lead.html')],
 }
+# "More Services" on each service page: six related services, chosen by topic and buyer journey,
+# so every service gets contextual links (the old SERVICES[:6] never linked the last six).
+RELATED = {
+    "website-development": ["shopify-development", "search-engine-optimization", "lead-generation", "google-ads", "saas-marketing", "ecommerce-seo"],
+    "shopify-development": ["ecommerce-seo", "website-development", "meta-ads", "google-ads", "tiktok-marketing", "social-media-marketing"],
+    "search-engine-optimization": ["ecommerce-seo", "saas-seo", "chatgpt-ads", "website-development", "google-ads", "lead-generation"],
+    "social-media-marketing": ["meta-ads", "tiktok-marketing", "lead-generation", "google-ads", "shopify-development", "chatgpt-ads"],
+    "google-ads": ["meta-ads", "lead-generation", "chatgpt-ads", "search-engine-optimization", "saas-marketing", "tiktok-marketing"],
+    "ecommerce-seo": ["shopify-development", "search-engine-optimization", "google-ads", "meta-ads", "tiktok-marketing", "website-development"],
+    "meta-ads": ["google-ads", "tiktok-marketing", "social-media-marketing", "lead-generation", "shopify-development", "chatgpt-ads"],
+    "tiktok-marketing": ["meta-ads", "social-media-marketing", "shopify-development", "google-ads", "lead-generation", "ecommerce-seo"],
+    "chatgpt-ads": ["google-ads", "search-engine-optimization", "saas-marketing", "meta-ads", "lead-generation", "saas-seo"],
+    "saas-marketing": ["saas-seo", "google-ads", "lead-generation", "chatgpt-ads", "website-development", "meta-ads"],
+    "saas-seo": ["saas-marketing", "search-engine-optimization", "chatgpt-ads", "lead-generation", "google-ads", "website-development"],
+    "lead-generation": ["google-ads", "meta-ads", "saas-marketing", "website-development", "social-media-marketing", "tiktok-marketing"],
+}
+BY_SLUG = {o["slug"]: o for o in SERVICES}
+assert sorted(RELATED) == sorted(BY_SLUG), "RELATED must list every service"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -171,8 +189,15 @@ def media(icon, label, extra="", slug=None):
     if img:
         load = 'loading="eager" fetchpriority="high"' if label == "hero" else 'loading="lazy"'
         pos = f' style="object-position:{img["pos"]}"' if img.get("pos") else ""
+        base = f"../assets/images/services/{slug}-{label}"
+        # 640px copies (made with Pillow next to each photo) for phones and normal screens.
+        sizes = "(max-width: 700px) 90vw, 1200px" if "wide" in extra else "(max-width: 700px) 90vw, 560px"
+        small = os.path.join(ROOT, "assets", "images", "services", f"{slug}-{label}-640.webp")
+        srcset = (f' srcset="{base}-640.webp 640w, {base}.webp {img["w"]}w" sizes="{sizes}"'
+                  if os.path.exists(small) else "")  # tools/make_image_variants.py makes the copies
         return (f'<figure class="sv-media sv-media--photo {extra}" data-img-slot="{esc(label)}">'
-                f'<img src="../assets/images/services/{slug}-{label}.webp" alt="{esc(img["alt"])}" '
+                f'<img src="{base}.webp"{srcset} '
+                f'alt="{esc(img["alt"])}" '
                 f'width="{img["w"]}" height="{img["h"]}"{pos} {load} decoding="async"></figure>')
     return (f'<figure class="sv-media {extra}" data-img-slot="{esc(label)}">'
             f'<i class="{icon}" aria-hidden="true"></i></figure>')
@@ -223,9 +248,9 @@ def page(s):
 <title>{title}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="OpenAgent"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="{og_img}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"></noscript><link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"></noscript><link rel="stylesheet" href="../assets/css/icons.css?v={CSS_VER}">
 <link rel="stylesheet" href="../assets/css/style.css?v={CSS_VER}"><link rel="stylesheet" href="../assets/css/monochrome.css?v={CSS_VER}"><link rel="stylesheet" href="../assets/css/services.css?v={CSS_VER}">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MYQHFB4QNL"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH']}});try{{if(localStorage.getItem('oa-consent')==='granted')gtag('consent','update',{{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}})}}catch(e){{}}gtag('js',new Date());gtag('config','G-MYQHFB4QNL')</script>
+<script>addEventListener("load",function(){{var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-MYQHFB4QNL";document.head.appendChild(s)}});</script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH']}});try{{if(localStorage.getItem('oa-consent')==='granted')gtag('consent','update',{{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}})}}catch(e){{}}gtag('js',new Date());gtag('config','G-MYQHFB4QNL')</script>
 {ld(svc_ld)}
 {ld(faq_ld)}
 {ld(bc_ld)}
@@ -246,7 +271,7 @@ def page(s):
     faqs = "".join(f'<div class="faq-item{" open" if n == 0 else ""}"><button class="faq-q" type="button"><span>{text(q)}</span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span></button><div class="faq-a"><p>{text(a)}</p></div></div>'
                    for n, (q, a) in enumerate(s["faq"]))
     logos = "".join(f'<img src="../{f}" alt="{esc(a)}" width="148" height="148" loading="lazy">' for f, a in TOOLS)
-    others = [o for o in SERVICES if o["slug"] != slug][:6]
+    others = [BY_SLUG[r] for r in RELATED[slug]]
     more = "".join(f'<a class="sv-more-card" href="{o["slug"]}.html"><i class="{o["icon"]}" aria-hidden="true"></i><span>{text(o["nav"])}</span><i class="fa-solid fa-arrow-right sv-more-arrow" aria-hidden="true"></i></a>' for o in others)
 
     main = f"""<main id="main-content" class="sv-page">

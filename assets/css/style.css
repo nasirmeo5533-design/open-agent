@@ -221,7 +221,7 @@ h4 { font-size: 1.08rem; }
   color: var(--pink); font-weight: 700; font-size: 13px;
   text-transform: uppercase; letter-spacing: .14em; margin-bottom: 14px;
 }
-.tag-label::before { content: "\f005"; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: 11px; }
+.tag-label::before { content: ""; display: inline-block; width: 12.4px; height: 11px; background-color: currentColor; -webkit-mask: var(--fa-star) center/contain no-repeat; mask: var(--fa-star) center/contain no-repeat; }
 .card-link {
   display: inline-flex; align-items: center; gap: 8px;
   font-weight: 600; font-size: 14.5px; color: var(--indigo);

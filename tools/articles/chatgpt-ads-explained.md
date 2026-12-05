@@ -57,7 +57,7 @@ So you can measure clicks and conversions, but you won't get conversation transc
 | Data and tools | New, still developing | Very mature reporting and targeting |
 | Maturity | Early; formats and rules still changing | Established for over two decades |
 
-These ads are not a replacement for [Google Ads](google-ads-budget-small-business.html). For most businesses they are a test budget alongside proven channels.
+These ads are not a replacement for [Google Ads](../services/google-ads.html). For most businesses they are a test budget alongside proven channels.
 
 ## Which businesses should test ChatGPT ads now
 
