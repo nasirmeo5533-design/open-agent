@@ -102,7 +102,7 @@ How often you post matters less than whether you keep going. We covered that in 
 
 When you outsource social media management, hand over the production line and keep the knowledge. A good partner takes planning, design, video, publishing and reporting off your plate, and uses a short regular session to capture the stories and expertise that only your business has.
 
-If you want that system set up for your brand, our [social media marketing service](../services/social-media-marketing.html) covers the calendar, content and publishing on an agreed cadence. When you are ready to add paid reach, [Meta Ads](../services/meta-ads.html) can put your best posts in front of new customers.
+If you want that system set up for your brand, our [social media management services](../services/social-media-marketing.html) cover the calendar, content and publishing on an agreed cadence. For short-form video, our [TikTok marketing](../services/tiktok-marketing.html) team handles filming plans, posting and creators. When you are ready to add paid reach, [Meta Ads](../services/meta-ads.html) can put your best posts in front of new customers.
 
 ## Frequently asked questions
 

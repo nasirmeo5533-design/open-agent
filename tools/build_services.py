@@ -16,7 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from services_data import SERVICES, REDIRECTS, GENERIC_WHY, IMAGES  # noqa: E402
+from services_data import SERVICES, REDIRECTS, OLD_URLS, GENERIC_WHY, IMAGES  # noqa: E402
 
 SITE = "https://open-agent.agency"
 WA = "https://wa.me/923703159642"
@@ -28,23 +28,22 @@ ORG_SAMEAS = [
     "https://x.com/Abeergrowth",
     "https://www.facebook.com/profile.php?id=61572143246804",
     "https://www.instagram.com/growthbot_02/",
-    "https://www.linkedin.com/in/abeer-nasir-3052b628a/",
     "https://www.linkedin.com/company/openagent.agency/",
 ]
 PORTFOLIO_SLUGS = {"meta-ads", "social-media-marketing"}
 READING = {
     "website-development": [('How Much Does a Small Business Website Cost? What You Are Actually Paying For', 'small-business-website-cost.html')],
-    "shopify-development": [('Shopify Speed Optimization: Why Your Store Is Slow and What Fixes It', 'shopify-store-speed.html'), ('How Much Does a Small Business Website Cost? What You Are Actually Paying For', 'small-business-website-cost.html')],
-    "search-engine-optimization": [('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html')],
-    "social-media-marketing": [('Should You Outsource Social Media Management? What to Keep In-House', 'outsource-social-media-management.html'), ('How Often Should a Business Post on Social Media?', 'social-media-posting-frequency.html')],
-    "google-ads": [('How Much Should a Small Business Spend on Google Ads?', 'google-ads-budget-small-business.html'), ('Meta Ads vs Google Ads: How to Choose for Your Business', 'meta-vs-google-ads.html')],
+    "shopify-development": [('Shopify Speed Optimization: Why Your Store Is Slow and What Fixes It', 'shopify-store-speed.html'), ('How Much Does a Small Business Website Cost? What You Are Actually Paying For', 'small-business-website-cost.html'), ('Ecommerce Category Page SEO: Why Collection Pages Often Outrank Products', 'ecommerce-category-page-seo.html'), ('Meta Conversions API: What It Is and Why Your Facebook Ads Need It', 'meta-conversions-api.html'), ('TikTok Shop vs TikTok Ads: Which Should Your Brand Start With?', 'tiktok-shop-vs-tiktok-ads.html')],
+    "search-engine-optimization": [('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html'), ('Ecommerce Category Page SEO: Why Collection Pages Often Outrank Products', 'ecommerce-category-page-seo.html'), ('ChatGPT Ads Explained: How Advertising in ChatGPT Works', 'chatgpt-ads-explained.html')],
+    "social-media-marketing": [('Should You Outsource Social Media Management? What to Keep In-House', 'outsource-social-media-management.html'), ('How Often Should a Business Post on Social Media?', 'social-media-posting-frequency.html'), ('TikTok Shop vs TikTok Ads: Which Should Your Brand Start With?', 'tiktok-shop-vs-tiktok-ads.html')],
+    "google-ads": [('How Much Should a Small Business Spend on Google Ads?', 'google-ads-budget-small-business.html'), ('Meta Ads vs Google Ads: How to Choose for Your Business', 'meta-vs-google-ads.html'), ('ChatGPT Ads Explained: How Advertising in ChatGPT Works', 'chatgpt-ads-explained.html')],
     "ecommerce-seo": [('Ecommerce Category Page SEO: Why Collection Pages Often Outrank Products', 'ecommerce-category-page-seo.html'), ('Shopify Speed Optimization: Why Your Store Is Slow and What Fixes It', 'shopify-store-speed.html'), ('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html')],
     "meta-ads": [('Meta Conversions API: What It Is and Why Your Facebook Ads Need It', 'meta-conversions-api.html'), ('Meta Ads vs Google Ads: How to Choose for Your Business', 'meta-vs-google-ads.html')],
-    "tiktok-marketing": [('TikTok Shop vs TikTok Ads: Which Should Your Brand Start With?', 'tiktok-shop-vs-tiktok-ads.html')],
+    "tiktok-marketing": [('TikTok Shop vs TikTok Ads: Which Should Your Brand Start With?', 'tiktok-shop-vs-tiktok-ads.html'), ('Should You Outsource Social Media Management? What to Keep In-House', 'outsource-social-media-management.html')],
     "chatgpt-ads": [('ChatGPT Ads Explained: How Advertising in ChatGPT Works', 'chatgpt-ads-explained.html')],
-    "saas-marketing": [('Free Trial or Demo? How to Choose the Right SaaS Funnel', 'saas-free-trial-vs-demo.html'), ('SaaS Comparison and Alternative Pages That Rank and Convert', 'saas-comparison-pages.html')],
-    "saas-seo": [('SaaS Comparison and Alternative Pages That Rank and Convert', 'saas-comparison-pages.html'), ('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html')],
-    "lead-generation": [('Speed to Lead: Why Response Time Decides Whether a Lead Buys', 'speed-to-lead.html')],
+    "saas-marketing": [('Free Trial or Demo? How to Choose the Right SaaS Funnel', 'saas-free-trial-vs-demo.html'), ('SaaS Comparison and Alternative Pages That Rank and Convert', 'saas-comparison-pages.html'), ('ChatGPT Ads Explained: How Advertising in ChatGPT Works', 'chatgpt-ads-explained.html')],
+    "saas-seo": [('SaaS Comparison and Alternative Pages That Rank and Convert', 'saas-comparison-pages.html'), ('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html'), ('Free Trial or Demo? How to Choose the Right SaaS Funnel', 'saas-free-trial-vs-demo.html')],
+    "lead-generation": [('Speed to Lead: Why Response Time Decides Whether a Lead Buys', 'speed-to-lead.html'), ('Meta Conversions API: What It Is and Why Your Facebook Ads Need It', 'meta-conversions-api.html')],
 }
 # "More Services" on each service page: six related services, chosen by topic and buyer journey,
 # so every service gets contextual links (the old SERVICES[:6] never linked the last six).
@@ -221,8 +220,10 @@ def page(s):
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faq"]]}
     svc_ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "url": f"{SITE}/",
-         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS},
+        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "alternateName": ["Open Agent", "OpenAgent Digital Marketing Agency"], "url": f"{SITE}/",
+         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS,
+         "founder": {"@type": "Person", "@id": f"{SITE}/#abeer-nasir", "name": "Abeer Nasir", "jobTitle": "Founder",
+                     "sameAs": ["https://www.linkedin.com/in/abeer-nasir-3052b628a/", "https://x.com/Abeergrowth"]}},
         {"@type": "Service", "name": name, "serviceType": name, "url": url, "provider": {"@id": f"{SITE}/#organization"},
          "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Country", "name": "United Kingdom"}, {"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "Australia"}, {"@type": "Place", "name": "Europe"}], "description": s["desc"]}]}
     if slug in HERO_VIDEO:
@@ -390,6 +391,27 @@ def page(s):
     return refresh_lists(doc, "")
 
 
+def old_url_stub(target):
+    """Stub for an old URL at any folder depth: every link is absolute."""
+    url = f"{SITE}/{target}"
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, follow">
+<title>Page moved | OpenAgent</title>
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={url}">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/branding/favicons/favicon-32x32.png">
+</head>
+<body>
+<p>This page has moved. <a href="{url}">Continue to the new page</a>.</p>
+<script>location.replace('{url}');</script>
+</body>
+</html>
+"""
+
+
 def stub(target):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -436,6 +458,10 @@ def main():
     for old, new in REDIRECTS.items():
         assert old not in slugs and new in slugs, (old, new)
         write(f"services/{old}.html", stub(new))
+    for path, target in OLD_URLS.items():
+        assert os.path.exists(os.path.join(ROOT, target)), target
+        os.makedirs(os.path.join(ROOT, os.path.dirname(path)), exist_ok=True)
+        write(path, old_url_stub(target))
 
     # refresh nav/footer lists on every other active page
     pages = glob.glob("*.html") + glob.glob("blog/*.html")
@@ -455,7 +481,7 @@ def main():
     i = sm.index("</url>", sm.index(f"{SITE}/services.html")) + len("</url>")
     sm = sm[:i] + entries + sm[i:]
     write("sitemap.xml", sm)
-    print(f"built {len(SERVICES)} service pages, {len(REDIRECTS)} redirects")
+    print(f"built {len(SERVICES)} service pages, {len(REDIRECTS)} redirects, {len(OLD_URLS)} old-URL stubs")
 
 
 if __name__ == "__main__":

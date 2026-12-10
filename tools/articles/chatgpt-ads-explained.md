@@ -103,7 +103,7 @@ Paid placement is one way to show up in ChatGPT. The other is being mentioned in
 
 Advertising in ChatGPT is new, real and still changing. They appear below relevant answers, reach Free and Go users, and can be bought through partners or a beta Ads Manager on CPM or CPC. For businesses whose customers research decisions with AI, a measured test makes sense now, as long as tracking is in place and expectations are realistic.
 
-Our [ChatGPT ads and AI search service](../services/chatgpt-ads.html) covers campaign setup, tracking and the GEO work that helps AI assistants recommend your business. For software companies, see our guide to [SaaS comparison pages](saas-comparison-pages.html).
+Our [ChatGPT ads and AI search service](../services/chatgpt-ads.html) covers campaign setup, tracking and the GEO work that helps AI assistants recommend your business. If you are planning budgets across channels, see [how much a small business should spend on Google Ads](google-ads-budget-small-business.html) and [Meta Ads vs Google Ads](meta-vs-google-ads.html). For software companies, see our guide to [SaaS comparison pages](saas-comparison-pages.html).
 
 ## Frequently asked questions
 

@@ -470,6 +470,26 @@ REDIRECTS = {
     "gohighlevel": "lead-generation",
 }
 
+# Old URLs from earlier versions of the site that Google still shows. Each gets a
+# redirect stub (meta refresh + canonical) at the old path, pointing to the closest
+# live page. Paths are repo-relative; targets are root-relative live pages.
+# Left as 404 on purpose: blog/ai-tools-small-business.html, refund.html (no
+# matching page), about/, contact/, pricing/ (a folder next to about.html etc. can
+# change how GitHub Pages serves /about).
+OLD_URLS = {
+    "services/index.html": "services.html",
+    "services/social-media/index.html": "services/social-media-marketing.html",
+    "services/meta-google-ads/index.html": "services/meta-ads.html",
+    "services/ai-website-development/index.html": "services/website-development.html",
+    "blog/index.html": "blogs.html",
+    "blog.html": "blogs.html",
+    "blog-post/index.html": "blogs.html",
+    "pricing.html": "services.html",
+    "blog/interior-design-clients-online.html": "services/social-media-marketing.html",
+    "blog/meta-ads-real-estate-leads.html": "services/meta-ads.html",
+    "blog/ai-chatbot-property-inquiries.html": "blog/speed-to-lead.html",
+}
+
 # --- Photos ---
 # assets/images/services/<slug>-<slot>.webp. Stock photos from Unsplash (Unsplash License:
 # free for commercial use, no attribution required). Replace a file with your own photo

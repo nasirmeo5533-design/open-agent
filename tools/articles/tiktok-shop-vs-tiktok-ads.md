@@ -87,7 +87,7 @@ Many brands end up running both: Shop for impulse purchases discovered in the fe
 
 TikTok Shop and TikTok Ads are not competing choices so much as different tools. Shop turns attention into in-app purchases; Ads send attention where you choose. Both rely on content that feels native to TikTok.
 
-Our [TikTok marketing service](../services/tiktok-marketing.html) covers organic content, TikTok Ads and TikTok Shop support. If you are weighing TikTok against other channels, our guide to [outsourcing social media management](outsource-social-media-management.html) explains how to set up content production that keeps going.
+Our [TikTok marketing service](../services/tiktok-marketing.html) covers organic content, TikTok Ads and TikTok Shop support. If you sell from your own site, a fast [Shopify store](../services/shopify-development.html) makes ad clicks convert, and [Meta Ads](../services/meta-ads.html) can retarget the people your videos reach. If you are weighing TikTok against other channels, our guide to [outsourcing social media management](outsource-social-media-management.html) explains how to set up content production that keeps going.
 
 ## Frequently asked questions
 

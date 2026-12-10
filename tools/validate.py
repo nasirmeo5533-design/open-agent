@@ -32,9 +32,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://open-agent.agency/"
 SKIP = {"google3cef563566032184.html"}
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from services_data import REDIRECTS  # noqa: E402
+from services_data import REDIRECTS, OLD_URLS  # noqa: E402
 
-STUBS = {f"services/{old}.html" for old in REDIRECTS}  # old slug -> new slug
+STUBS = {f"services/{old}.html" for old in REDIRECTS} | set(OLD_URLS)  # redirect stubs
 
 errors, warns = [], []
 

@@ -27,7 +27,6 @@ UPDATED_TEXT = "November 29, 2026"
 ORG_SAMEAS = [
     "https://www.facebook.com/profile.php?id=61572143246804",
     "https://www.instagram.com/growthbot_02/",
-    "https://www.linkedin.com/in/abeer-nasir-3052b628a/",
     "https://x.com/Abeergrowth",
     "https://www.linkedin.com/company/openagent.agency/",
 ]
@@ -167,8 +166,10 @@ def page(a, shell):
     e = lambda s: html.escape(s, quote=True)  # noqa: E731
 
     graph = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "url": f"{SITE}/",
-         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS},
+        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "alternateName": ["Open Agent", "OpenAgent Digital Marketing Agency"], "url": f"{SITE}/",
+         "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS,
+         "founder": {"@type": "Person", "@id": f"{SITE}/#abeer-nasir", "name": "Abeer Nasir", "jobTitle": "Founder",
+                     "sameAs": ["https://www.linkedin.com/in/abeer-nasir-3052b628a/", "https://x.com/Abeergrowth"]}},
         {"@type": "Article", "@id": f"{url}#article", "headline": title, "description": a["description"],
          "image": [f"{SITE}/{og}"], "author": {"@id": f"{SITE}/#organization"},
          "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": url,

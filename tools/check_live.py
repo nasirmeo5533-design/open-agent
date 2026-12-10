@@ -85,6 +85,13 @@ def main():
             fails.append(f"stub {old}: status {status}, expected noindex + canonical/refresh to {new}")
         elif get(target)[0] != 200:
             fails.append(f"stub {old}: target {target} not 200")
+    from services_data import OLD_URLS  # noqa: E402
+    for path, target in OLD_URLS.items():
+        url = SITE + (path[:-len("index.html")] if path.endswith("/index.html") else path)
+        status, body, _ = get(url)
+        h = body.decode("utf-8", "replace")
+        if status != 200 or f"url={SITE}{target}" not in h:
+            fails.append(f"old URL {url}: status {status}, expected refresh to {target}")
     print("redirect stubs checked")
 
     for url in ("http://open-agent.agency/", "https://www.open-agent.agency/", "http://www.open-agent.agency/"):

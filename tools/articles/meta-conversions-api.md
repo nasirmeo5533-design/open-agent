@@ -86,7 +86,7 @@ If your sales happen after a lead form, on WhatsApp or over the phone, the websi
 
 The Meta Conversions API is no longer an advanced extra. It is the standard way to keep conversion data reliable as browser tracking weakens. Run it alongside the pixel, deduplicate with matching event IDs, improve Event Match Quality, and send offline outcomes where your sales happen after the click.
 
-Our [Meta Ads management service](../services/meta-ads.html) includes Conversions API setup and checks as part of every campaign. If you are still deciding which platform to start with, read [Meta Ads vs Google Ads](meta-vs-google-ads.html).
+Our [Meta Ads management service](../services/meta-ads.html) includes Conversions API setup and checks as part of every campaign. If you sell online, our [Shopify store development](../services/shopify-development.html) work includes pixel and Conversions API setup from day one, and our [lead generation](../services/lead-generation.html) service uses the same tracking to report cost per qualified lead. If you are still deciding which platform to start with, read [Meta Ads vs Google Ads](meta-vs-google-ads.html).
 
 ## Frequently asked questions
 
