@@ -133,7 +133,7 @@ SERVICES = [
         "answer": ('What does social media management include?', ['Social media management is the planning, creation and publishing of content on your business profiles, plus replying to comments and messages and reporting on what works. The aim is a steady, recognisable presence that keeps your brand visible and turns followers into enquiries over time.', 'At OpenAgent, the social media specialist on my team builds a monthly content calendar around your offers, then produces and schedules posts on the platforms your customers actually use. Each post has one clear job: explain, prove or start a conversation. A monthly report covers reach, engagement and enquiries, and the plan is adjusted based on those numbers rather than on how many posts went out.']),
         "h1": "Social Media Marketing <strong>That Keeps Your Brand Visible.</strong>",
         "kicker": "Strategy, content, publishing and community",
-        "lede": "Consistent, on-brand social media builds trust long before a customer contacts you. My team plans, creates and publishes content for your platforms every month, and keep your community engaged in between.",
+        "lede": "Consistent, on-brand social media builds trust long before a customer contacts you. My team plans, creates and publishes content for your platforms every month, and keeps your community engaged in between.",
         "problem_h": "Posting Without a Plan?",
         "problem_sub": "Random posts and long silences make a brand easy to forget.",
         "problem_p": "Most businesses post in bursts, then go quiet when things get busy. Content doesn't match the platform, nobody replies to comments and there's no way to tell what's working. A simple monthly system fixes that.",
@@ -313,8 +313,8 @@ SERVICES = [
         "short": "your ChatGPT Ads",
         "nav": "ChatGPT Ads Management",
         "icon": "fa-solid fa-robot",
-        "title": "ChatGPT Ads & AI Search Optimization (GEO) | OpenAgent",
-        "desc": 'ChatGPT Ads management for early advertisers: campaign setup, targeting, ad copy and measurement for businesses that want to reach people inside ChatGPT.',
+        "title": "ChatGPT Ads Management & AI Visibility | OpenAgent",
+        "desc": 'ChatGPT Ads management for early advertisers: setup, targeting, ad copy and tracking, plus an AI visibility audit so assistants describe your brand correctly.',
         "answer": ('What is ChatGPT Ads management?', ['ChatGPT Ads management is the setup and running of paid placements inside ChatGPT, where ads appear alongside answers to what people are asking. Because the channel is new, good management means careful testing, clear tracking and honest expectations about what the early data can and cannot show.', 'At OpenAgent, the specialist on my team who focuses on ChatGPT advertising sets up campaigns around the questions your buyers ask, writes ads that fit a conversational setting and connects tracking to your site. Tests start small, and results are compared with your other channels on cost per lead or sale. You get plain reporting and a clear call on whether the channel deserves more budget.']),
         "h1": "ChatGPT Ads Management <strong>For the New AI Search Era.</strong>",
         "kicker": "AI assistant ads and AI search visibility",
@@ -478,7 +478,7 @@ REDIRECTS = {
 IMAGES = {
     "website-development": {
         "hero": {
-            "alt": "Laptop showing code on a bright desk",
+            "alt": "Laptop showing website code on a bright desk, a site being built",
             "w": 1200,
             "h": 799
         },
@@ -495,7 +495,7 @@ IMAGES = {
     },
     "shopify-development": {
         "hero": {
-            "alt": "Store owner working on a laptop among clothing racks",
+            "alt": "Store owner managing a Shopify store on a laptop among clothing racks",
             "w": 1200,
             "h": 675
         },
@@ -512,7 +512,7 @@ IMAGES = {
     },
     "search-engine-optimization": {
         "hero": {
-            "alt": "Analytics graphs on a laptop screen",
+            "alt": "SEO traffic graphs on a laptop screen",
             "w": 1200,
             "h": 855
         },
@@ -529,7 +529,7 @@ IMAGES = {
     },
     "social-media-marketing": {
         "hero": {
-            "alt": "Person using a laptop and a phone together",
+            "alt": "Person managing social media posts on a laptop and a phone",
             "w": 1200,
             "h": 800
         },
@@ -546,7 +546,7 @@ IMAGES = {
     },
     "google-ads": {
         "hero": {
-            "alt": "Person reviewing an analytics dashboard on a laptop",
+            "alt": "Marketer reviewing a Google Ads analytics dashboard on a laptop",
             "w": 1200,
             "h": 800
         },
@@ -563,7 +563,7 @@ IMAGES = {
     },
     "ecommerce-seo": {
         "hero": {
-            "alt": "Online seller checking an order with boxes beside her",
+            "alt": "Online seller checking an ecommerce order with boxes beside her",
             "w": 1200,
             "h": 800
         },
@@ -580,7 +580,7 @@ IMAGES = {
     },
     "meta-ads": {
         "hero": {
-            "alt": "Hand holding a phone under a large like icon",
+            "alt": "Hand holding a phone under a large like icon, illustrating Facebook and Instagram ads",
             "pos": "50% 32%",
             "w": 1200,
             "h": 1797
@@ -598,7 +598,7 @@ IMAGES = {
     },
     "tiktok-marketing": {
         "hero": {
-            "alt": "Phone mounted on a tripod, ready to film",
+            "alt": "Phone mounted on a tripod, ready to film TikTok videos",
             "w": 1200,
             "h": 1800
         },
@@ -615,7 +615,7 @@ IMAGES = {
     },
     "chatgpt-ads": {
         "hero": {
-            "alt": "Robot and human hands reaching toward the letters AI",
+            "alt": "Robot and human hands reaching toward the letters AI, illustrating ChatGPT ads",
             "w": 1200,
             "h": 675
         },
@@ -632,7 +632,7 @@ IMAGES = {
     },
     "saas-marketing": {
         "hero": {
-            "alt": "Team working together on laptops",
+            "alt": "SaaS team planning marketing together on laptops",
             "w": 1200,
             "h": 801
         },
@@ -649,7 +649,7 @@ IMAGES = {
     },
     "saas-seo": {
         "hero": {
-            "alt": "Analytics data on a computer screen",
+            "alt": "SaaS analytics data on a computer screen",
             "w": 1200,
             "h": 800
         },
@@ -666,7 +666,7 @@ IMAGES = {
     },
     "lead-generation": {
         "hero": {
-            "alt": "Smiling support agent wearing a headset",
+            "alt": "Smiling sales agent wearing a headset, following up on new leads",
             "w": 1200,
             "h": 801
         },

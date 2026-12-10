@@ -1,7 +1,7 @@
 ---
 title: TikTok Shop vs TikTok Ads: Which Should Your Brand Start With?
 meta_title: TikTok Shop vs TikTok Ads: Where to Start | OpenAgent
-description: TikTok Shop and TikTok Ads solve different problems. Compare costs, fees, who each suits, and how brands use organic video, creators and ads together.
+description: TikTok Shop vs TikTok Ads compared: fees, costs, who each suits and how to combine organic video, creators and ads. Includes a simple way to choose.
 keyword: tiktok shop vs tiktok ads
 service: tiktok-marketing
 category: TikTok Marketing
@@ -90,6 +90,14 @@ TikTok Shop and TikTok Ads are not competing choices so much as different tools.
 Our [TikTok marketing service](../services/tiktok-marketing.html) covers organic content, TikTok Ads and TikTok Shop support. If you are weighing TikTok against other channels, our guide to [outsourcing social media management](outsource-social-media-management.html) explains how to set up content production that keeps going.
 
 ## Frequently asked questions
+
+### TikTok vs TikTok Shop: what is the difference?
+
+TikTok is the video app where people watch and post content. TikTok Shop is a shopping feature inside that app, where brands list products and people buy without leaving TikTok. You can use TikTok for organic videos and ads without ever opening a TikTok Shop.
+
+### Is TikTok Shop the same as TikTok Ads?
+
+No. TikTok Shop is a place to sell: products are listed and bought inside the app, and TikTok takes a fee on each sale. TikTok Ads is a way to pay for reach: you buy views or clicks and can send people to your own website, a lead form or your TikTok Shop. Many brands use both together.
 
 ### Is TikTok Shop worth it for small brands?
 

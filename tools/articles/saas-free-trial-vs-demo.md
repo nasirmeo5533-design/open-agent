@@ -88,6 +88,18 @@ The offer in your ads matters too. One analysis of B2B SaaS paid search found th
 - **Respond fast.** A demo request that waits a day often goes cold. We cover why in [speed to lead](speed-to-lead.html).
 - **Measure pipeline and revenue,** not just demo bookings.
 
+## When a SaaS free trial is a bad idea
+
+A free trial only works if someone can reach the product's value alone, within the trial period. It is usually a bad idea when:
+
+- **Setup comes before value.** If the product needs integrations, data imports or admin work before it does anything useful, most trial users stop before they see why it matters.
+- **A committee makes the decision.** When security, finance and IT all have to sign off, one person's trial rarely moves the deal. A demo and a guided pilot fit that process better.
+- **The price is high.** Buyers spending a large annual amount expect to talk to someone. A self-serve trial can make an expensive product feel unsupported.
+- **Results take weeks to show.** Tools whose payoff appears over a quarter, such as forecasting or SEO software, look empty in a 14-day trial.
+- **Trial users are expensive to support.** If every trial needs onboarding calls anyway, you are already running demos, just without qualifying people first.
+
+In those cases a demo, or a demo followed by a short guided pilot, usually converts better than an open trial.
+
 ## Signs you picked the wrong model
 
 - **Lots of trial signups, few activations:** the product needs more guidance, or the trial is too short to reach value.
