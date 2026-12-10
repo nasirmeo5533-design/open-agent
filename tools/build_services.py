@@ -220,7 +220,7 @@ def page(s):
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faq"]]}
     svc_ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "alternateName": ["Open Agent", "OpenAgent Digital Marketing Agency"], "url": f"{SITE}/",
+        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "foundingDate": "2024", "alternateName": ["Open Agent", "OpenAgent Digital Marketing Agency"], "url": f"{SITE}/",
          "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS,
          "founder": {"@type": "Person", "@id": f"{SITE}/#abeer-nasir", "name": "Abeer Nasir", "jobTitle": "Founder",
                      "sameAs": ["https://www.linkedin.com/in/abeer-nasir-3052b628a/", "https://x.com/Abeergrowth"]}},

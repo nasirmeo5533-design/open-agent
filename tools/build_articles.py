@@ -169,12 +169,12 @@ def page(a, shell):
     e = lambda s: html.escape(s, quote=True)  # noqa: E731
 
     graph = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "alternateName": ["Open Agent", "OpenAgent Digital Marketing Agency"], "url": f"{SITE}/",
+        {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "OpenAgent", "foundingDate": "2024", "alternateName": ["Open Agent", "OpenAgent Digital Marketing Agency"], "url": f"{SITE}/",
          "logo": f"{SITE}/assets/images/branding/favicons/android-chrome-192x192.png", "sameAs": ORG_SAMEAS,
          "founder": {"@type": "Person", "@id": f"{SITE}/#abeer-nasir", "name": "Abeer Nasir", "jobTitle": "Founder",
                      "sameAs": ["https://www.linkedin.com/in/abeer-nasir-3052b628a/", "https://x.com/Abeergrowth"]}},
         {"@type": "Article", "@id": f"{url}#article", "headline": title, "description": a["description"],
-         "image": [f"{SITE}/{og}"], "author": {"@id": f"{SITE}/#organization"},
+         "image": [f"{SITE}/{og}", f"{SITE}/{hero}"], "author": {"@id": f"{SITE}/#organization"},
          "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": url,
          "keywords": a["keyword"], "about": svc["name"],
          "datePublished": PUBLISHED, "dateModified": UPDATED},
