@@ -2,7 +2,7 @@
 
     python tools/make_image_variants.py
 
-Creates <name>-640.webp next to every service photo, the founder portrait and the homepage client
+Creates <name>-640.webp next to every service and blog photo, the founder portrait and the homepage client
 screenshot, unless the copy is already newer than the original. Needs Pillow (pip install pillow).
 Run it after replacing any of those photos, then rebuild the service pages.
 """
@@ -13,6 +13,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES = (glob.glob(os.path.join(ROOT, "assets/images/services/*.webp"))
+           + glob.glob(os.path.join(ROOT, "assets/images/blog/*.webp"))
            + [os.path.join(ROOT, "assets/images/founder/abeer-founder.webp"),
               os.path.join(ROOT, "assets/images/portfolio/client-sales-90-days.webp")])
 

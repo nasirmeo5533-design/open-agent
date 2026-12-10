@@ -161,6 +161,9 @@ def page(a, shell):
     hero = f"assets/images/services/{a['service']}-hero.webp"
     with Image.open(os.path.join(ROOT, hero)) as im:
         hw, hh = im.size
+        _v = hero[:-5] + "-640.webp"
+        hero_srcset = (f' srcset="../{_v} 640w, ../{hero} {hw}w" sizes="(max-width: 800px) 92vw, 760px"'
+                       if os.path.exists(os.path.join(ROOT, _v)) else "")
     og = f"assets/images/og/blog/{slug}.jpg"
     og_image(hero, og)
     e = lambda s: html.escape(s, quote=True)  # noqa: E731
@@ -223,7 +226,7 @@ def page(a, shell):
     <h1>{inline(title)}</h1>
     <p class="post-byline">By the OpenAgent team</p>
 
-    <figure class="post-hero"><img src="../{hero}" alt="{e(a["image_alt"])}" loading="eager" width="{hw}" height="{hh}"></figure>
+    <figure class="post-hero"><img src="../{hero}"{hero_srcset} alt="{e(a["image_alt"])}" loading="eager" fetchpriority="high" decoding="async" width="{hw}" height="{hh}"></figure>
 
 {render(a["blocks"])}
 
