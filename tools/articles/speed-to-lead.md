@@ -11,15 +11,15 @@ Businesses spend heavily to get an enquiry: ads, SEO, landing pages, content. Th
 
 This guide covers what research says about response time, why most businesses are slow, and how to set up fast follow-up without hiring a call centre.
 
-**Short answer:** speed to lead is how quickly you respond to a new enquiry. Research published in Harvard Business Review found that firms contacting leads within an hour were far more likely to qualify them than firms that waited longer. Yet independent tests show many companies take hours or days. Fixing it usually means instant alerts, an automatic first reply, and a clear rule for who responds and how fast.
+**Short answer:** speed to lead is how quickly you respond to a new enquiry. A 2011 study published in Harvard Business Review found that firms contacting leads within an hour were far more likely to qualify them than firms that waited longer. Yet independent tests show many companies take hours or days. Fixing it usually means instant alerts, an automatic first reply, and a clear rule for who responds and how fast.
 
 ## What the research says about response time
 
 The best-known study is "The Short Life of Online Sales Leads", published in Harvard Business Review in 2011. Its authors analysed lead data from more than two thousand US companies and found that firms which tried to contact a lead within an hour of the enquiry were nearly seven times as likely to qualify it as firms that waited longer ([Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)).
 
-More recent tests show the problem hasn't gone away. Workato submitted demo requests to 114 B2B companies and found that well over 99% did not respond within five minutes, with phone responses averaging more than 14 hours ([Workato](https://www.workato.com/the-connector/lead-response-time-study/)).
+More recent tests show the problem hasn't gone away. Workato submitted demo requests to 114 B2B companies and found that well over 99% did not respond within five minutes, and among the companies that did phone back, the average wait for that call was more than 14 hours ([Workato](https://www.workato.com/the-connector/lead-response-time-study/)).
 
-You will see bigger multipliers quoted online ("21 times", "100 times"). Many come from older vendor-sponsored studies and mix up the odds of contacting a lead with the odds of qualifying one. The consistent finding is simpler: the sooner you respond, the better your chances, and most businesses respond far more slowly than they think.
+You will see bigger multipliers quoted online ("21 times", "100 times"). Some come from older vendor-sponsored studies and mix up the odds of contacting a lead with the odds of qualifying one. The consistent finding is simpler: the sooner you respond, the better your chances, and most businesses respond far more slowly than they think.
 
 ## Why fast response matters so much
 
@@ -30,7 +30,7 @@ You will see bigger multipliers quoted online ("21 times", "100 times"). Many co
 
 ### When speed matters less
 
-Not every sale is won in five minutes. For complex B2B purchases with long evaluations, a thoughtful, well-prepared reply within a few hours can beat a rushed call. MarketingSherpa has published a case where cutting response time to minutes changed little for a complex sale. Speed matters most for transactional and local services: repairs, quotes, bookings and inbound sales enquiries.
+Not every sale is won in five minutes. For complex B2B purchases with long evaluations, a thoughtful, well-prepared reply within a few hours can beat a rushed call. Speed matters most for transactional and local services: repairs, quotes, bookings and inbound sales enquiries.
 
 ## Why most businesses respond slowly
 
@@ -87,7 +87,7 @@ If you run Meta or Google ads, the leads you follow up quickly are the ones most
 
 ## Conclusion
 
-The fastest way to get more customers is often not more leads, but faster replies to the ones you already have. Measure your response time, alert the right person instantly, send an automatic first reply, set a clear rule, and follow up more than once.
+Often the cheapest way to get more customers is to reply faster to the leads you already have. Measure your response time, alert the right person instantly, send an automatic first reply, set a clear rule, and follow up more than once.
 
 Our [lead generation service](../services/lead-generation.html) covers the whole path: campaigns, landing pages, lead capture and fast follow-up setup. If you're paying for clicks, check that the budget is sized properly too: [how much to spend on Google Ads](google-ads-budget-small-business.html).
 
@@ -99,15 +99,15 @@ Speed to lead is the time between a new enquiry arriving (a form, call, WhatsApp
 
 ### What is a good lead response time?
 
-For most inbound enquiries, aim for a personal response within minutes during working hours, and within the first hour at most. Research published in Harvard Business Review found firms responding within an hour were far more likely to qualify leads. Complex B2B sales can allow a well-prepared reply within a few hours.
+For most inbound enquiries, aim for a personal reply within minutes during working hours and within the hour at most. Complex B2B sales can allow a well-prepared reply within a few hours.
 
 ### Does the five-minute rule really work?
 
-Responding within five minutes helps most for transactional and local services, where buyers contact several businesses and choose quickly. The exact multipliers quoted online vary and often come from vendor studies. The consistent finding is that faster is better and most businesses are much slower than they think.
+It helps most for transactional and local services, where buyers contact several businesses and choose quickly. Treat the big multipliers quoted online with caution; the reliable lesson is simply that faster is better.
 
 ### How can a small business respond to leads faster?
 
-Send instant lead alerts to a phone, use an automatic first reply, set a clear response rule with a named owner, and keep all enquiries in one inbox or CRM. Even a simple WhatsApp Business setup with notifications and a greeting message improves response time quickly.
+Start with the basics in the steps above: phone alerts, an automatic first reply and a named owner. Even a simple WhatsApp Business setup with notifications and a greeting message makes a quick difference.
 
 ### Should I call or message new leads first?
 

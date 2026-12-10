@@ -11,7 +11,7 @@ Ask five web designers what a small business website costs and you will get five
 
 This guide breaks the price into the parts you are actually paying for, so you can compare quotes properly and decide what your business needs right now.
 
-**Short answer:** a simple brochure site from a freelancer or small agency usually costs a few hundred to a few thousand dollars, while custom design, online stores and booking or membership features push the price much higher. Expect yearly running costs too: domain, hosting or platform fees, and maintenance.
+**Short answer:** as a rough guide, a simple brochure site from a freelancer or small agency costs about $500 to $2,500, while custom design, online stores and booking or membership features push the price much higher. Expect yearly running costs too: domain, hosting or platform fees, and maintenance.
 
 ## Why website quotes vary so much
 
@@ -44,9 +44,9 @@ Contact forms are standard. Booking systems, quote calculators, payment, member 
 
 A site that loads quickly and has proper titles, headings and structured data starts in a much better position on Google. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) covers these basics, and its guidance on [Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals) explains the loading, responsiveness and layout-stability measures it looks at. Some quotes include this groundwork; cheap ones often do not.
 
-## Small business website cost by type
+## Typical price ranges by website type
 
-These are rough market ranges for freelancers and small agencies, not fixed prices. Large agencies charge more, and DIY builders cost less in money but more in your time.
+These are rough market ranges based on typical freelancer and small-agency quotes, not fixed prices. Large agencies charge more, and DIY builders cost less in money but more in your time.
 
 | Website type | What it usually includes | Rough one-off cost |
 |---|---|---|
@@ -114,7 +114,7 @@ If you want a quote based on your actual pages and goals, our [website developme
 
 ### How much should a small business pay for a website?
 
-Most small businesses pay somewhere between a few hundred and a few thousand dollars for a simple, professional site built by a freelancer or small agency. Custom design, copywriting, online stores and integrations raise the price. The right budget depends on how much of your revenue the website is expected to bring in.
+As a rough guide, a simple, professional site from a freelancer or small agency costs about $500 to $2,500. Custom design, copywriting, online stores and integrations raise the price. The right budget depends on how much of your revenue the website is expected to bring in.
 
 ### Is it cheaper to build a website yourself?
 
@@ -126,7 +126,7 @@ Typical ongoing costs are hosting or a platform plan, the yearly domain renewal,
 
 ### How long does it take to build a small business website?
 
-A simple site with ready content can launch in two to four weeks. Custom design, copywriting and features like booking or payments usually take four to ten weeks. The most common delay is content, so having your text and photos ready is the fastest way to shorten the timeline.
+As a typical guide, a simple site with ready content can launch in two to four weeks, while custom design, copywriting and features like booking or payments take more like four to ten weeks. The most common delay is content, so having your text and photos ready is the fastest way to shorten the timeline.
 
 ### Does a new website include SEO?
 

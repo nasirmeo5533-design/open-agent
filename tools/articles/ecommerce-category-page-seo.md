@@ -155,7 +155,7 @@ Set a keyword-led title, meta description and URL handle under "Search engine li
 
 ### What should a category page SEO checklist include?
 
-One main keyword per category, the keyword in the title, H1 and URL, a short intro, buying guidance below the products, best sellers first, links to subcategories, breadcrumbs with structured data, controlled filter URLs and fast mobile loading.
+Use the checklist above. The essentials are one main keyword per category, a matching title and H1, useful text around the products, and controlled filter URLs.
 
 ### Are category pages more important than product pages for SEO?
 

@@ -7,7 +7,7 @@ service: chatgpt-ads
 category: ChatGPT Ads
 image_alt: Robot hand and human hand reaching toward the letters AI, illustrating ChatGPT ads
 ---
-For years, the question was whether ChatGPT would ever carry advertising. In 2026 it does. OpenAI began testing ads in ChatGPT early in the year and has since opened buying to more advertisers. For businesses, **ChatGPT ads** are a new way to appear at the moment someone is asking an AI assistant for help with a decision.
+For years, people wondered whether ChatGPT would ever carry advertising. OpenAI announced plans to test ads in January 2026 and widened ad buying in May 2026. For businesses, **ChatGPT ads** are a new way to appear at the moment someone is asking an AI assistant for help with a decision.
 
 This guide explains how advertising in ChatGPT works, based on OpenAI's own announcements, who sees them, how buying works, what advertisers can and cannot access, and which businesses should test them now.
 
@@ -33,9 +33,9 @@ According to OpenAI, ads are shown on the Free and Go tiers. OpenAI stated that 
 
 ### Where ads are not shown
 
-OpenAI stated that ads are not shown to users it knows or predicts are under 18, and that ads are not eligible to appear near sensitive or regulated topics such as health, mental health or politics.
+OpenAI has said it will not show ads in accounts where the user says, or OpenAI predicts, they are under 18, and that ads are not eligible to appear near sensitive or regulated topics such as health, mental health or politics ([OpenAI](https://openai.com/index/our-approach-to-advertising-and-expanding-access/)).
 
-## How to buy ChatGPT ads
+## How to buy ads in ChatGPT
 
 In May 2026, OpenAI announced new ways to buy ([OpenAI](https://openai.com/index/new-ways-to-buy-chatgpt-ads/)):
 
@@ -43,7 +43,7 @@ In May 2026, OpenAI announced new ways to buy ([OpenAI](https://openai.com/index
 - **Through a self-serve Ads Manager** in beta, opening gradually, where advertisers register, set budgets, bids and pacing, upload ads and view results.
 - **Pricing:** the early pilot ran on CPM (cost per thousand impressions). OpenAI added CPC bidding, where advertisers are charged based on clicks, and said both models continue.
 
-Availability has been expanding by country through 2026, and reports from trade press differ on exact markets and dates. Check [OpenAI's advertising site](https://ads.openai.com/) for current eligibility in your country before planning a campaign.
+Availability varies by market and is still changing. Check [OpenAI's advertising site](https://ads.openai.com/) for current eligibility in your country before planning a campaign.
 
 ## What advertisers can and can't see
 
@@ -57,7 +57,7 @@ So you can measure clicks and conversions, but you won't get conversation transc
 
 ## ChatGPT ads vs Google Ads
 
-| | ChatGPT ads | Google Search ads |
+| | Ads in ChatGPT | Google Search ads |
 |---|---|---|
 | Trigger | Context of a conversation | Keywords in a search |
 | Placement | Below the AI answer | Above and below search results |
@@ -67,7 +67,7 @@ So you can measure clicks and conversions, but you won't get conversation transc
 
 These ads are not a replacement for [Google Ads](../services/google-ads.html). For most businesses they are a test budget alongside proven channels.
 
-## Which businesses should test ChatGPT ads now
+## Which businesses should test ads in ChatGPT now
 
 They are most promising where people use AI assistants to research decisions:
 
@@ -101,7 +101,7 @@ Paid placement is one way to show up in ChatGPT. The other is being mentioned in
 
 ## Conclusion
 
-Advertising in ChatGPT is new, real and still changing. They appear below relevant answers, reach Free and Go users, and can be bought through partners or a beta Ads Manager on CPM or CPC. For businesses whose customers research decisions with AI, a measured test makes sense now, as long as tracking is in place and expectations are realistic.
+Advertising in ChatGPT is new, real and still changing. Ads appear below relevant answers, reach Free and Go users, and can be bought through partners or a beta Ads Manager on CPM or CPC. For businesses whose customers research decisions with AI, a measured test makes sense now, as long as tracking is in place and expectations are realistic.
 
 Our [ChatGPT ads and AI search service](../services/chatgpt-ads.html) covers campaign setup, tracking and the GEO work that helps AI assistants recommend your business. If you are planning budgets across channels, see [how much a small business should spend on Google Ads](google-ads-budget-small-business.html) and [Meta Ads vs Google Ads](meta-vs-google-ads.html). For software companies, see our guide to [SaaS comparison pages](saas-comparison-pages.html).
 
@@ -121,7 +121,7 @@ Yes. The free plan is still free, and ads are one of the ways OpenAI pays for it
 
 ### Does ChatGPT have ads now?
 
-Yes. OpenAI began testing ads in ChatGPT in 2026 and has expanded buying options since, including a beta self-serve Ads Manager and CPC bidding announced in May 2026. Ads appear below relevant answers for users on the Free and Go plans.
+Yes. OpenAI announced plans to test ads in January 2026 and widened ad buying in May 2026, adding a beta self-serve Ads Manager and CPC bidding. Ads appear below relevant answers for users on the Free and Go plans.
 
 ### Do paid ChatGPT plans show ads?
 
@@ -129,7 +129,7 @@ According to OpenAI, ads are shown on the Free and Go tiers, while Plus, Pro, Bu
 
 ### How much do ChatGPT ads cost?
 
-OpenAI sells ads on a CPM basis (per thousand impressions) and has added CPC bidding (per click). Actual costs depend on competition, targeting and market. Trade press has reported early pricing ranges, but they vary by source, so start with a fixed test budget and measure cost per conversion.
+OpenAI sells ads on a CPM basis (per thousand impressions) and has added CPC bidding (per click). Actual costs depend on competition, targeting and market. OpenAI has not published a rate card, so start with a fixed test budget and measure cost per conversion.
 
 ### Can advertisers see my ChatGPT conversations?
 

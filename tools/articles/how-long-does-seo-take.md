@@ -9,7 +9,7 @@ image_alt: Laptop showing traffic charts used to track how long SEO takes to wor
 ---
 "How long does SEO take?" is the question every business owner asks before paying for it, and the most common answer is "it depends". That is true, but it is not useful. This guide gives a realistic timeline, explains what actually happens in each phase, and shows which factors make SEO faster or slower for your site.
 
-**Short answer:** most websites start to see measurable SEO movement within three to six months, and meaningful traffic and leads usually take six to twelve months. Google's own staff have said that some changes show quickly while larger improvements take months, and that there is no fixed timeframe. A new site in a competitive market takes longer; an established site with technical problems can improve faster once they are fixed.
+**Short answer:** in our experience, most websites start to see measurable SEO movement within three to six months, and meaningful traffic and leads usually take six to twelve months. Google's own staff have said that some changes show quickly while larger improvements take months, and that there is no fixed timeframe. A new site in a competitive market takes longer; an established site with technical problems can improve faster once they are fixed.
 
 ## Why SEO takes time
 
@@ -37,6 +37,8 @@ This is what a typical engagement looks like for a small business website. Your 
 | 12 months + | Competitive terms, expansion to new topics | Steady, compounding results |
 
 Notice that impressions in Google Search Console usually rise before clicks do. That is a good early sign: Google is testing your pages for more searches.
+
+By the end of month three you should be able to check progress yourself, even before traffic grows: a list of the technical fixes made, important pages indexed in Search Console, rising impressions for target keywords (even at lower positions), new or improved pages published to a plan, and tracking for calls, forms and WhatsApp clicks from organic visits. If none of this exists after three months, ask what has actually been done.
 
 ## Factors that make SEO faster or slower
 
@@ -70,18 +72,6 @@ Local searches such as "electrician near me" usually have fewer competitors than
 
 National or international terms are different. You compete with every business and publisher targeting the same phrase, so the timeline stretches towards the longer end of the range. Many businesses start with local and specific searches, then widen their targets as the site builds authority.
 
-## What you should see in the first 90 days
-
-Even before traffic grows, a good SEO programme should show progress you can verify:
-
-- Technical issues found and fixed, with a list of what changed.
-- Important pages indexed in Google Search Console.
-- Rising impressions for target keywords, even at lower positions.
-- New or improved pages published on a clear plan.
-- Tracking in place for calls, forms and WhatsApp clicks from organic visits.
-
-If none of this exists after three months, ask what has actually been done.
-
 ## How to speed up SEO results (without shortcuts)
 
 1. **Fix technical problems first.** They block everything else.
@@ -98,7 +88,7 @@ For most businesses that sell to people who search before buying, yes. Paid ads 
 
 ## Conclusion
 
-So, how long does SEO take? Expect early signs within three months, meaningful results within six to twelve, and compounding returns after that. The speed depends on your site's history, your competition, technical health and how consistently the work continues.
+So, how long does SEO take? As a rough guide, expect early signs within three months, meaningful results within six to twelve, and compounding returns after that. The speed depends on your site's history, your competition, technical health and how consistently the work continues.
 
 If you want a realistic plan for your site and market, our [SEO service](../services/search-engine-optimization.html) starts with an audit and a written scope. For online stores, see our guide to [ecommerce category page SEO](ecommerce-category-page-seo.html).
 
@@ -106,7 +96,7 @@ If you want a realistic plan for your site and market, our [SEO service](../serv
 
 ### Can SEO work in one month?
 
-Some changes can show within weeks, especially technical fixes on an established site or improvements to pages already ranking on page two. But for most sites, one month is too short to judge SEO. Expect early movement in three months and clearer results in six to twelve.
+Some changes can show within weeks, especially technical fixes on an established site or improvements to pages already ranking on page two. But for most sites, one month is too short to judge SEO. As a rough guide, expect early movement in three months and clearer results in six to twelve.
 
 ### Why is my website not ranking after six months?
 

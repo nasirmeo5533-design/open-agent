@@ -37,7 +37,7 @@ Older apps often inserted code snippets directly into theme files. Uninstalling 
 
 ### 3. Oversized images and the first screen
 
-Product photos uploaded straight from a camera can be several megabytes each. Shopify serves resized versions when the theme uses its image filters correctly, but older or customised themes sometimes load full-size images, or lazy-load the hero image (which delays LCP instead of helping it).
+Product photos uploaded straight from a camera can be several megabytes each. Shopify serves resized versions when the theme uses its `image_url` and `image_tag` filters ([Shopify theme performance docs](https://shopify.dev/docs/storefronts/themes/best-practices/performance)), but older or customised themes sometimes load full-size images, or lazy-load the hero image (which delays LCP instead of helping it).
 
 ### 4. Sliders, autoplay video and heavy hero sections
 
@@ -49,13 +49,13 @@ Analytics, ad pixels, heatmaps, chat widgets and review carousels all add reques
 
 ### 6. An outdated or heavily customised theme
 
-Shopify's current themes (Online Store 2.0) are built with performance in mind. A theme bought years ago, or one with many custom edits, may load features the store no longer uses.
+Themes listed in the Shopify Theme Store have to meet a minimum Lighthouse performance score across home, collection and product pages ([Shopify theme requirements](https://shopify.dev/docs/storefronts/themes/store/requirements)). A theme bought years ago, or one with many custom edits, may load features the store no longer uses.
 
 ## Shopify speed optimization fixes, in order
 
 | Fix | Effort | Typical impact |
 |---|---|---|
-| Remove apps you don't need | Low | Often the biggest single gain |
+| Remove apps you don't need | Low | In our experience, often one of the biggest gains |
 | Clean leftover app code from the theme | Medium | Removes hidden scripts |
 | Replace slider or video hero with one static image | Low | Faster main content on home page |
 | Don't lazy-load the first-screen image | Low | Better LCP |
@@ -91,7 +91,7 @@ Upload images at sensible dimensions (very large originals are rarely needed), u
 
 ## Why speed matters for sales and SEO
 
-A faster store reduces the number of visitors who give up before the page loads, especially on mobile data. It also helps ads: you pay for every click from Meta or Google, whether the page loads in two seconds or eight. Google uses page experience signals as part of its ranking systems, though relevance and content still matter more. Speed is rarely the only reason a store ranks or converts, but a slow store makes every other channel work harder.
+A faster store reduces the number of visitors who give up before the page loads, especially on mobile data. It also helps ads: you pay for every click from Meta or Google, whether the page loads in two seconds or eight. Google uses [page experience](https://developers.google.com/search/docs/appearance/page-experience) signals as part of its ranking systems, though relevance and content still matter more. Speed is rarely the only reason a store ranks or converts, but a slow store makes every other channel work harder.
 
 ## Conclusion
 
@@ -115,7 +115,7 @@ Focus on Core Web Vitals rather than a single score. Google's "good" thresholds 
 
 ### Does changing my Shopify theme improve speed?
 
-It can, especially if your current theme is old or heavily customised. Shopify's current themes are built with performance in mind. But a new theme loaded with the same apps and scripts will be slow again, so do the app and script audit at the same time.
+It can, especially if your current theme is old or heavily customised. Current Theme Store themes have to meet Shopify's performance requirements. But a new theme loaded with the same apps and scripts will be slow again, so do the app and script audit at the same time.
 
 ### Does store speed affect Google rankings?
 

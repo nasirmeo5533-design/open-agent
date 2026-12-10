@@ -11,17 +11,13 @@ TikTok has become a place where people discover products and, increasingly, buy 
 
 **Short answer:** TikTok Shop lets people buy inside TikTok, and works best for physical products with impulse appeal, a price that suits quick decisions and content that shows the product in use. TikTok Ads send paid traffic to your own site or shop, and suit brands that need a controlled, measurable funnel or sell services. Many brands start with organic content and a small ad test, then add TikTok Shop once they know which products and videos work.
 
-## A quick note on TikTok in the US
-
-TikTok's US operations are now run by a new joint venture, TikTok USDS Joint Venture, after the divestiture deal closed in January 2026, with Oracle, Silver Lake and MGX among the investors ([Axios](https://www.axios.com/2026/01/23/tiktok-deal-trump-app-ban)). For advertisers and sellers, the practical result is that the app continues to operate in the US. Policies and features can still change, so check TikTok's current seller and advertising terms before committing a large budget.
-
 ## What TikTok Shop is
 
 TikTok Shop is a marketplace inside the app. Products appear in videos, live streams, creator posts and a shop tab, and customers check out without leaving TikTok.
 
 ### How TikTok Shop costs work
 
-You don't pay to list products, but TikTok charges a referral fee on each sale. Many 2026 seller guides put the standard US rate at around 6% of the item price for most categories, with some categories lower and introductory rates for new sellers; some guides report changes during 2026, so confirm the current rate in Seller Center ([LitCommerce](https://litcommerce.com/blog/tiktok-shop-fees/)). On top of that, budget for:
+You don't pay to list products, but TikTok charges a referral fee on each sale. TikTok's standard referral fee has been reported at 6% to 8% of the item price for most categories in 2026, depending on category and when you sell; check the current rate in TikTok Shop Seller Center. Some categories are lower, and new sellers may get an introductory rate ([LitCommerce](https://litcommerce.com/blog/tiktok-shop-fees/)). On top of that, budget for:
 
 - **Creator affiliate commissions,** if creators promote your products.
 - **Fulfilment costs,** whether you ship yourself or use Fulfilled by TikTok.
@@ -85,7 +81,7 @@ Many brands end up running both: Shop for impulse purchases discovered in the fe
 
 ## Conclusion
 
-TikTok Shop and TikTok Ads are not competing choices so much as different tools. Shop turns attention into in-app purchases; Ads send attention where you choose. Both rely on content that feels native to TikTok.
+TikTok Shop and TikTok Ads do different jobs, and you can use either or both. Shop turns attention into in-app purchases; Ads send attention where you choose. Both rely on content that feels native to TikTok.
 
 Our [TikTok marketing service](../services/tiktok-marketing.html) covers organic content, TikTok Ads and TikTok Shop support. If you sell from your own site, a fast [Shopify store](../services/shopify-development.html) makes ad clicks convert, and [Meta Ads](../services/meta-ads.html) can retarget the people your videos reach. If you are weighing TikTok against other channels, our guide to [outsourcing social media management](outsource-social-media-management.html) explains how to set up content production that keeps going.
 
@@ -105,7 +101,7 @@ It can be, especially for physical products that look good in short videos and s
 
 ### How much does TikTok Shop charge sellers?
 
-TikTok charges a referral fee on each sale rather than a listing fee. Many 2026 guides put the standard US rate around 6% for most categories, with exceptions by category and introductory rates for new sellers. Creator commissions, fulfilment and returns are extra. Always confirm current rates in Seller Center.
+TikTok charges a referral fee on each sale rather than a listing fee. The rate varies by category and has changed during 2026, so check the current figure in TikTok Shop Seller Center. Creator commissions, fulfilment and returns are extra.
 
 ### Can I run TikTok Ads without TikTok Shop?
 
@@ -118,7 +114,3 @@ Spark Ads are ads that promote an existing organic TikTok post, either from your
 ### Do I need creators to succeed on TikTok Shop?
 
 Not strictly, but creators drive a large share of Shop sales. Their videos and live streams reach audiences that already trust them. Most successful Shop sellers combine their own content with an affiliate programme that pays creators a commission on sales.
-
-### Is TikTok still available for businesses in the US?
-
-Yes. After the divestiture deal closed in January 2026, TikTok's US operations are run by TikTok USDS Joint Venture and the app continues to operate. As with any platform, rules and features can change, so review current terms before large investments.

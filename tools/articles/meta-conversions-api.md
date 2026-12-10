@@ -52,7 +52,7 @@ Events Manager shows whether deduplication is working. If you see a warning abou
 
 ## Event Match Quality: the number to watch
 
-Event Match Quality (EMQ) is a score from 1 to 10 that shows how well the customer information you send can be matched to Meta accounts. Meta's guidance is to aim for 6.0 or higher where possible ([Meta for Developers](https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices)).
+Event Match Quality (EMQ) is a score out of 10, shown in Events Manager, that indicates how well the customer information you send can be matched to Meta accounts. Higher is better ([Meta for Developers](https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices)).
 
 You improve EMQ by sending more matching parameters, hashed where required:
 
@@ -80,7 +80,7 @@ For Shopify, the Facebook and Instagram sales channel app offers a data-sharing 
 Shopify has one of the easiest setups, because Meta's own sales channel app sends server events for you.
 
 1. **Install the Facebook and Instagram app** from the Shopify App Store and connect your Meta business account, ad account, page and dataset (pixel).
-2. **Set the data-sharing level.** The app offers several levels, such as Standard, Enhanced and Maximum. The higher levels add server-side events through the Conversions API. Choose the highest level your consent setup allows.
+2. **Set the data-sharing level.** The app offers three levels: Standard, Enhanced and Maximum ([Shopify Help Center](https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing)). Standard uses the pixel only; Enhanced and Maximum add server-side events through the Conversions API. Choose the highest level your consent setup allows.
 3. **Connect consent.** If you show a cookie banner, make sure it uses Shopify's customer privacy settings so events follow each visitor's choice.
 4. **Remove duplicate senders.** If an older app, a theme snippet or a tag manager also sends Purchase to Meta, turn it off. Two senders without matching event IDs is the most common cause of doubled sales.
 5. **Check Events Manager.** Purchase, Add to Cart and Initiate Checkout should show both Browser and Server, with deduplication working.
@@ -147,7 +147,7 @@ The API itself is free to use. Costs come from setup and hosting: platform integ
 
 ### What is a good Event Match Quality score?
 
-Meta's guidance is to aim for 6.0 or higher out of 10 where possible. Purchase and lead events usually reach higher scores because customers enter an email or phone number. Send more customer parameters, hashed where required, to improve the score.
+EMQ is a score out of 10 shown in Events Manager, and higher is better. There is no single pass mark to hit, so work on the events with the lowest scores first. Purchase and lead events usually reach higher scores because customers enter an email or phone number. Send more customer parameters, hashed where required, to improve the score.
 
 ### Why are my Meta conversions double-counted?
 
