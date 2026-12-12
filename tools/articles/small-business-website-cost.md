@@ -5,6 +5,7 @@ description: What a small business website costs, what drives the price up or do
 keyword: small business website cost
 service: website-development
 category: Website Development
+updated: 2026-12-11
 image_alt: Laptop showing website code on a desk while building a small business website
 ---
 Ask five web designers what a small business website costs and you will get five answers that differ by thousands. That is not always because someone is overcharging. The quotes usually describe different websites. The real **small business website cost** depends on how many pages you need, who writes the content, what the site has to do, and who looks after it once it is live.

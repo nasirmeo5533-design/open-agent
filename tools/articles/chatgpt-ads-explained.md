@@ -5,6 +5,7 @@ description: How ChatGPT ads work in 2026: why OpenAI added them, where they app
 keyword: chatgpt ads
 service: chatgpt-ads
 category: ChatGPT Ads
+updated: 2026-12-12
 image_alt: Robot hand and human hand reaching toward the letters AI, illustrating ChatGPT ads
 ---
 For years, people wondered whether ChatGPT would ever carry advertising. OpenAI announced plans to test ads in January 2026 and widened ad buying in May 2026. For businesses, **ChatGPT ads** are a new way to appear at the moment someone is asking an AI assistant for help with a decision.
@@ -17,8 +18,6 @@ This guide explains how advertising in ChatGPT works, based on OpenAI's own anno
 
 OpenAI's own explanation is in the title of its January 2026 announcement: "Our approach to advertising and expanding access" ([OpenAI](https://openai.com/index/our-approach-to-advertising-and-expanding-access/)). Most people use ChatGPT on the free plan, and running it costs a lot. Ads give OpenAI a way to pay for free and low-cost access without asking every user to subscribe.
 
-That is also why ads are limited to the Free and Go plans. People who pay for Plus, Pro, Business or Enterprise do not see them, according to the same post.
-
 For businesses, the reason matters less than the result: a large audience that asks ChatGPT for advice before buying can now be reached with a paid placement, in the same conversation where the decision is being made.
 
 ## How ChatGPT ads work
@@ -29,7 +28,7 @@ The key difference from search ads is context. Instead of matching a short keywo
 
 ### Who sees the ads
 
-According to OpenAI, ads are shown on the Free and Go tiers. OpenAI stated that Plus, Pro, Business and Enterprise subscriptions do not include ads ([OpenAI](https://openai.com/index/our-approach-to-advertising-and-expanding-access/)).
+According to OpenAI, ads are shown on the Free and Go tiers, the free and low-cost access they help pay for. OpenAI stated that Plus, Pro, Business and Enterprise subscriptions do not include ads ([OpenAI](https://openai.com/index/our-approach-to-advertising-and-expanding-access/)).
 
 ### Where ads are not shown
 
@@ -41,13 +40,14 @@ In May 2026, OpenAI announced new ways to buy ([OpenAI](https://openai.com/index
 
 - **Through partners:** large agency groups (Dentsu, Omnicom, Publicis and WPP) and technology partners including Adobe, Criteo, Kargo, Pacvue and StackAdapt.
 - **Through a self-serve Ads Manager** in beta, opening gradually, where advertisers register, set budgets, bids and pacing, upload ads and view results.
-- **Pricing:** the early pilot ran on CPM (cost per thousand impressions). OpenAI added CPC bidding, where advertisers are charged based on clicks, and said both models continue.
+
+On pricing, the early pilot ran on CPM (cost per thousand impressions). OpenAI then added CPC bidding, where advertisers are charged based on clicks, and said both models continue.
 
 Availability varies by market and is still changing. Check [OpenAI's advertising site](https://ads.openai.com/) for current eligibility in your country before planning a campaign.
 
 ## What advertisers can and can't see
 
-This is the question most businesses ask first. OpenAI's stated position:
+OpenAI says advertisers see overall results, not conversations:
 
 - Conversations are kept private from advertisers, and OpenAI says it does not sell user data to advertisers.
 - Advertisers receive **aggregated performance insights**, not individual conversations.

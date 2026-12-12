@@ -5,6 +5,7 @@ description: How to set a Google Ads budget for a small business: the maths from
 keyword: google ads budget for small business
 service: google-ads
 category: Google Ads
+updated: 2026-12-12
 image_alt: Laptop showing a marketing analytics dashboard used to plan a Google Ads budget
 ---
 There is no magic number for a Google Ads budget. A plumber in a small town and a law firm in a big city can spend the same amount and get completely different results, because the cost of a click in their markets is completely different. What you can do is work out a budget from your own numbers, so you know what to expect before spending anything.
@@ -40,7 +41,9 @@ Work backwards from the result you want.
 | Clicks needed | 15 ÷ 0.05 = 300 |
 | Monthly budget | 300 × $4 = $1,200 |
 
-Then check this against value. If one in four enquiries becomes a customer, 15 enquiries means about 4 customers. If a customer is worth $1,000 in profit over time, $1,200 of ad spend is easily justified. If a customer is worth $150, the same budget loses money, and you need cheaper keywords, a better conversion rate or a different channel.
+Check the budget against what a customer is worth. If one in four enquiries becomes a customer, 15 enquiries means about 4 customers. If a customer is worth $1,000 in profit over time, $1,200 of ad spend is easily justified. If a customer is worth $150, the same budget loses money, and you need cheaper keywords, a better conversion rate or a different channel.
+
+Google Ads asks for a daily budget, and treats it as an average. On a given day a campaign can spend up to twice its average daily budget, but over a month you won't be charged more than 30.4 times that daily amount ([Google Ads Help](https://support.google.com/google-ads/answer/6385083)). To get your daily budget, divide the monthly figure by 30.4.
 
 ## What if your budget is small?
 
@@ -58,8 +61,6 @@ If the maths shows your budget can only buy a handful of clicks a month, Google 
 Some PPC specialists use a simple rule of thumb: if your daily budget can't buy roughly 10 clicks a day on your main keywords, the account will learn very slowly. It is a rough guide, not a rule from Google, but it quickly shows when a campaign is underfunded.
 
 To check yours, divide your daily budget by your expected cost per click. At $30 a day and a $4 CPC, you get about 7 or 8 clicks a day. That might be enough for a very focused local campaign, but too little to test several services at once.
-
-Remember that Google treats your budget as a daily average. On a given day a campaign can spend up to twice its average daily budget, but over a month you won't be charged more than 30.4 times that daily amount ([Google Ads Help](https://support.google.com/google-ads/answer/6385083)). To plan a monthly spend, divide it by 30.4 to get the daily budget.
 
 ## How long to test before judging results
 

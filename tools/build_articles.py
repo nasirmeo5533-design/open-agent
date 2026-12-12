@@ -1,12 +1,14 @@
 """Build blog/<slug>.html pages from tools/articles/<slug>.md.
 
 Each .md file has a front-matter block (title, meta_title, description, keyword,
-service, category, image_alt) and a Markdown body. The section starting with
+service, category, image_alt, updated) and a Markdown body. "updated" (YYYY-MM-DD) is
+the date of the last real content change: keep it equal to <lastmod> in sitemap.xml. The section starting with
 "## Frequently asked questions" becomes the visible FAQ and the FAQPage JSON-LD.
 
 The page shell (head assets, header, footer) is taken from TEMPLATE so it stays in
 step with the rest of the site. Run: python tools/build_articles.py
 """
+import calendar
 import glob
 import html
 import json
@@ -22,8 +24,6 @@ SITE = "https://open-agent.agency"
 TEMPLATE = "blog/social-media-posting-frequency.html"
 PUBLISHED = "2026-11-28"
 PUBLISHED_TEXT = "November 28, 2026"
-UPDATED = "2026-11-29"
-UPDATED_TEXT = "November 29, 2026"
 ORG_SAMEAS = [
     "https://www.facebook.com/profile.php?id=61572143246804",
     "https://www.instagram.com/growthbot_02/",
@@ -125,6 +125,8 @@ def parse(path):
     for chunk in re.split(r"\n### ", "\n" + faq_md.strip())[1:]:
         q, a = chunk.split("\n", 1)
         faqs.append((q.strip(), " ".join(a.strip().split())))
+    y, mo, d = map(int, meta["updated"].split("-"))
+    meta["updated_text"] = f"{calendar.month_name[mo]} {d}, {y}"
     meta["slug"] = os.path.splitext(os.path.basename(path))[0]
     meta["blocks"] = md_blocks(main_md)
     meta["faqs"] = faqs
@@ -177,7 +179,7 @@ def page(a, shell):
          "image": [f"{SITE}/{og}", f"{SITE}/{hero}"], "author": {"@id": f"{SITE}/#organization"},
          "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": url,
          "keywords": a["keyword"], "about": svc["name"],
-         "datePublished": PUBLISHED, "dateModified": UPDATED},
+         "datePublished": PUBLISHED, "dateModified": a["updated"]},
         {"@type": "FAQPage", "@id": f"{url}#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(ans)}}
             for q, ans in a["faqs"]]},
@@ -210,7 +212,7 @@ def page(a, shell):
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="OpenAgent">
 <meta property="article:published_time" content="{PUBLISHED}">
-<meta property="article:modified_time" content="{UPDATED}">
+<meta property="article:modified_time" content="{a["updated"]}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(title)}">
 <meta name="twitter:description" content="{e(a["description"])}">
@@ -222,7 +224,7 @@ def page(a, shell):
 <article class="post">
   <div class="wrap post-inner">
     <a class="post-back" href="../blogs.html"><i class="fa-solid fa-arrow-left"></i> Back to Blog</a>
-    <div class="post-meta"><span><i class="fa-solid fa-calendar" aria-hidden="true"></i> <time datetime="{PUBLISHED}">{PUBLISHED_TEXT}</time></span><span>Updated <time datetime="{UPDATED}">{UPDATED_TEXT}</time></span><span class="cat-tag">{e(a["category"])}</span></div>
+    <div class="post-meta"><span><i class="fa-solid fa-calendar" aria-hidden="true"></i> <time datetime="{PUBLISHED}">{PUBLISHED_TEXT}</time></span><span>Updated <time datetime="{a["updated"]}">{a["updated_text"]}</time></span><span class="cat-tag">{e(a["category"])}</span></div>
     <h1>{inline(title)}</h1>
     <p class="post-byline">By the OpenAgent team</p>
 

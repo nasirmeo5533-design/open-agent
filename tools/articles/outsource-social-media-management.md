@@ -5,6 +5,7 @@ description: Should you outsource social media management? What to hand over, wh
 keyword: outsource social media management
 service: social-media-marketing
 category: Social Media Marketing
+updated: 2026-12-12
 image_alt: Social media manager editing a Facebook page on a laptop while checking a phone
 ---
 Most business owners who outsource social media management do it because posting keeps slipping. A busy month arrives, posting stops, and the account goes quiet for weeks. The real decision is which parts of the work to hand over, and which parts only you can do well.
@@ -32,6 +33,8 @@ When owners say "social media takes too much time", they usually mean production
 ### Content planning and the calendar
 
 A planned month removes the daily "what do we post today?" problem. An outside team can build the calendar around your offers, seasons and questions customers ask, then get your approval once.
+
+How often you post matters less than whether you keep going. We covered that in [how often a business should post on social media](social-media-posting-frequency.html).
 
 ### Design and video editing
 
@@ -127,8 +130,6 @@ Starting small lets you judge the quality of the content, and how well the team 
 ## How to measure whether it's working
 
 Followers and likes are easy to count but rarely pay the bills. Better signals are consistent publishing (no gaps), engagement from the right people, profile visits, website clicks, and above all enquiries and messages that mention social media. Track WhatsApp clicks and form submissions from social traffic so you can see the link to sales.
-
-How often you post matters less than whether you keep going. We covered that in [how often a business should post on social media](social-media-posting-frequency.html).
 
 ## Conclusion
 

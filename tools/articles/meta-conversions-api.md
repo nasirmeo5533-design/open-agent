@@ -5,11 +5,14 @@ description: What the Meta Conversions API (CAPI) is, how it differs from the pi
 keyword: meta conversions api
 service: meta-ads
 category: Meta Ads
+updated: 2026-12-12
 image_alt: Hand holding a phone below a large social media like notification, representing ad conversions
 ---
 If your Facebook and Instagram ads report fewer sales than your store actually made, you are not alone. Browser privacy settings, ad blockers and app tracking rules all stop some conversions from reaching Meta through the pixel. The **Meta Conversions API** (often called CAPI) closes much of that gap by sending conversion events from your server as well.
 
-You will also see it called the Facebook Conversions API, the Meta conversion API or simply the conversion API. They are all the same tool. This guide explains what it does, how it differs from the pixel, how to set it up on Shopify and other platforms, which events to send for a store or a lead-generation business, and how to avoid double-counting.
+You will also see it called the Facebook Conversions API, the Meta conversion API or simply the conversion API. They are all the same tool.
+
+This guide explains what it does, how it differs from the pixel, how to set it up on Shopify and other platforms, which events to send for a store or a lead-generation business, and how to avoid double-counting.
 
 **Short answer:** the Meta Conversions API sends events like purchases and leads directly from your website's server or platform to Meta, alongside the browser pixel. Meta then matches and deduplicates them. Better data means more accurate reporting and better optimisation, because Meta's delivery system learns from the conversions it can see.
 
@@ -27,8 +30,6 @@ When conversions go missing, two things happen. Your reports under-count results
 ## What the Meta Conversions API does
 
 The Conversions API is a server-to-server connection. When someone buys or submits a lead form, your server (or your platform, such as Shopify) sends that event to Meta directly, with customer information that helps Meta match it to an account. Meta's documentation recommends using the Conversions API together with the pixel rather than replacing it ([Meta for Developers](https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices)).
-
-Using both gives Meta two chances to receive each event, which is why deduplication matters.
 
 ## Conversions API vs pixel: what is the difference?
 
@@ -73,7 +74,7 @@ Only send data you are allowed to collect and share under your privacy policy an
 | Server-side tag manager (for example server-side Google Tag Manager) | Businesses already using tag management | More control, more setup and hosting cost |
 | Direct API integration | Custom sites, apps and CRMs | Most flexible; needs a developer |
 
-For Shopify, the Facebook and Instagram sales channel app offers a data-sharing setting that includes server-side events. Set it to the highest level your consent setup allows, then check Events Manager.
+WooCommerce and Wix have official integrations, as Shopify does (steps below). For a custom site, the Conversions API Gateway or server-side tagging is usually the next easiest route.
 
 ## Meta Conversions API for Shopify: step by step
 
@@ -85,8 +86,6 @@ Shopify has one of the easiest setups, because Meta's own sales channel app send
 4. **Remove duplicate senders.** If an older app, a theme snippet or a tag manager also sends Purchase to Meta, turn it off. Two senders without matching event IDs is the most common cause of doubled sales.
 5. **Check Events Manager.** Purchase, Add to Cart and Initiate Checkout should show both Browser and Server, with deduplication working.
 6. **Place a test order** (or use Test Events) and confirm it appears once, with value and currency.
-
-WooCommerce and Wix have similar official integrations. For a custom site, the Conversions API Gateway or server-side tagging is usually the next easiest route.
 
 ## What to send: an online store vs a lead-generation business
 

@@ -5,6 +5,7 @@ description: What speed to lead means, what research says about response time, a
 keyword: speed to lead
 service: lead-generation
 category: Lead Generation
+updated: 2026-12-12
 image_alt: Sales team with headsets responding to new leads at their desks
 ---
 Businesses spend heavily to get an enquiry: ads, SEO, landing pages, content. Then the lead sits in an inbox for a day. By the time someone replies, the prospect has spoken to a competitor or forgotten why they asked. **Speed to lead**, the time between an enquiry arriving and your first real response, is one of the cheapest ways to get more sales from the leads you already pay for.
@@ -38,7 +39,7 @@ Not every sale is won in five minutes. For complex B2B purchases with long evalu
 - **Form notifications land in spam** or go to someone who left the company.
 - **Nobody owns the lead** until a manager assigns it.
 - **Leads arrive out of hours,** at weekends or across time zones.
-- **Multiple channels:** forms, WhatsApp, Instagram DMs, phone, email, all checked at different times.
+- **Enquiries arrive on several channels** (forms, WhatsApp, Instagram DMs, phone, email), all checked at different times.
 
 ## How to improve your speed to lead
 

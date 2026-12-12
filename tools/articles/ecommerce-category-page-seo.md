@@ -5,6 +5,7 @@ description: Ecommerce category page SEO: a checklist, Shopify collection page t
 keyword: ecommerce category page SEO
 service: ecommerce-seo
 category: Ecommerce SEO
+updated: 2026-12-12
 image_alt: Ecommerce store owner checking an order on her phone beside packed parcels
 ---
 When store owners think about SEO, they usually think about product pages. But for many searches, the page Google ranks is a category page: "women's running shoes", "oak dining tables", "vegan protein powder". Shoppers searching broad terms want to compare options, and a category page shows them options. That is why **ecommerce category page SEO** is often the biggest opportunity an online store has.
@@ -45,7 +46,7 @@ Two or three sentences that confirm the shopper is in the right place and highli
 
 ### 4. Put helpful buying information below the products
 
-This is where most stores either do nothing or paste a block of keyword-stuffed text. Instead, answer the questions buyers ask: how to choose a size, which material suits which use, how care differs. Short sections with headings and a few FAQs are useful to shoppers and give Google more context.
+Answer the questions buyers ask: how to choose a size, which material suits which use, how care differs. Most stores either leave this space empty or paste in a block of keyword-stuffed text. Short sections with headings and a few FAQs are useful to shoppers and give Google more context.
 
 ### 5. Show products in a sensible order
 
@@ -107,9 +108,10 @@ Shopify calls category pages "collections", and a few settings decide how well t
 
 Category pages only work if shoppers and crawlers can reach them easily. A common guideline is to keep any product within three or four clicks of the home page: home, category, subcategory, product. Deeper structures hide products from shoppers and make them harder for Google to discover.
 
+Two habits keep the path short:
+
 - Link your main categories from the top menu.
 - Use breadcrumbs on category and product pages.
-- Don't paste the same introduction or FAQ block across many categories. Each page should say something specific about its own products.
 
 ## Filters and faceted navigation: the hidden SEO problem
 
@@ -124,7 +126,9 @@ A practical rule: let a filter combination become an indexable page only when pe
 
 ### Shopify and WooCommerce specifics
 
-Shopify creates collection URLs and product URLs inside collections (for example /collections/shoes/products/item). Current themes link to the canonical /products/ URL, but older or customised themes sometimes don't. Check that internal links point to the canonical product URL. On WooCommerce, filter plugins vary widely in how they build URLs, so check what your plugin generates before letting it loose on a large catalogue.
+Shopify also creates product URLs inside collections (for example /collections/shoes/products/item). Current themes link to the canonical /products/ URL, but older or customised themes sometimes don't, so check yours.
+
+On WooCommerce, filter plugins vary widely in how they build URLs, so check what your plugin generates before letting it loose on a large catalogue.
 
 ## Common category page mistakes
 
@@ -132,6 +136,7 @@ Shopify creates collection URLs and product URLs inside collections (for example
 |---|---|---|
 | No text at all | Google has little context beyond product names | Short intro plus buying guidance below products |
 | Long keyword-stuffed text above products | Pushes products down, reads badly | Keep above-grid text short and useful |
+| Same introduction or FAQ block on many categories | Pages say nothing specific about their products | Write each one for that category only |
 | Two categories targeting one keyword | Pages compete with each other | Merge, or give each a distinct target |
 | Every filter combination indexable | Thousands of thin pages, wasted crawl | Control filter URLs; index only proven demand |
 | Empty or tiny categories | Thin pages with little value | Merge or hide until stocked |

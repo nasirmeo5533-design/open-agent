@@ -5,6 +5,7 @@ description: Why Shopify stores slow down, how to read Shopify's speed report, a
 keyword: shopify speed optimization
 service: shopify-development
 category: Shopify Development
+updated: 2026-12-12
 image_alt: Clothing store owner working on her Shopify store on a laptop in her shop
 ---
 Shopify hosts your store on a fast global network, so a slow Shopify store is rarely a server problem. It is almost always something added on top: apps, oversized images, heavy theme features and third-party scripts. The good news is that **Shopify speed optimization** usually means removing and tidying, not rebuilding.
@@ -15,13 +16,13 @@ This guide explains how to measure your store's speed properly, what typically s
 
 ## How to measure Shopify speed properly
 
-Shopify's admin includes a Web Performance dashboard (under Online Store) based on **Core Web Vitals**, the measures Google uses for page experience:
+Shopify's admin includes a Web Performance dashboard (under Online Store) based on **Core Web Vitals**, the measures Google uses for page experience. The thresholds below come from Google's [Core Web Vitals documentation](https://web.dev/articles/vitals):
 
 - **Largest Contentful Paint (LCP):** how quickly the main content appears. Google's "good" threshold is 2.5 seconds or less.
 - **Interaction to Next Paint (INP):** how quickly the page responds when someone taps or clicks. Good is 200 milliseconds or less.
 - **Cumulative Layout Shift (CLS):** how much the layout jumps while loading. Good is 0.1 or less.
 
-These thresholds come from Google's [Core Web Vitals documentation](https://web.dev/articles/vitals). The important point: Shopify's report uses data from real visitors, so it reflects actual phones and networks. A lab test like PageSpeed Insights is useful for finding causes, but its score changes from run to run and is not what customers experience.
+Shopify's report uses data from real visitors, so it reflects actual phones and networks. A lab test like PageSpeed Insights is useful for finding causes, but its score changes from run to run and is not what customers experience.
 
 Measure your product pages and collection pages too, not just the home page. They often carry more apps and more images.
 
@@ -52,6 +53,8 @@ Analytics, ad pixels, heatmaps, chat widgets and review carousels all add reques
 Themes listed in the Shopify Theme Store have to meet a minimum Lighthouse performance score across home, collection and product pages ([Shopify theme requirements](https://shopify.dev/docs/storefronts/themes/store/requirements)). A theme bought years ago, or one with many custom edits, may load features the store no longer uses.
 
 ## Shopify speed optimization fixes, in order
+
+This is the order we would work in: remove what you don't need first, then fix what is left.
 
 | Fix | Effort | Typical impact |
 |---|---|---|
@@ -91,7 +94,9 @@ Upload images at sensible dimensions (very large originals are rarely needed), u
 
 ## Why speed matters for sales and SEO
 
-A faster store reduces the number of visitors who give up before the page loads, especially on mobile data. It also helps ads: you pay for every click from Meta or Google, whether the page loads in two seconds or eight. Google uses [page experience](https://developers.google.com/search/docs/appearance/page-experience) signals as part of its ranking systems, though relevance and content still matter more. Speed is rarely the only reason a store ranks or converts, but a slow store makes every other channel work harder.
+A faster store reduces the number of visitors who give up before the page loads, especially on mobile data. It also helps ads: you pay for every click from Meta or Google, whether the page loads in two seconds or eight. A slow store makes every other channel work harder.
+
+For SEO, speed helps but rarely decides. Google uses [page experience](https://developers.google.com/search/docs/appearance/page-experience) signals as part of its ranking systems, though relevance and content still matter more.
 
 ## Conclusion
 
