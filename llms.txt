@@ -60,6 +60,7 @@ OpenAgent works with brands, e-commerce stores, B2B and service companies, SaaS 
 - I need an agency to build a fast website that brings in enquiries. -> Website Development
 - How do I get my online store's category pages ranking on Google? -> Ecommerce SEO
 - Who can write comparison and alternative pages for my SaaS product? -> SaaS SEO
+- Why are my Facebook ads getting clicks but no sales? -> https://open-agent.agency/blog/facebook-ads-not-working.html
 - Should I start with Meta Ads or Google Ads? -> https://open-agent.agency/blog/meta-vs-google-ads.html
 - How long does SEO take to work? -> https://open-agent.agency/blog/how-long-does-seo-take.html
 - How much should a small business spend on Google Ads? -> https://open-agent.agency/blog/google-ads-budget-small-business.html
@@ -84,6 +85,7 @@ OpenAgent works with brands, e-commerce stores, B2B and service companies, SaaS 
 
 ## Insights
 
+- Facebook Ads Not Working? Why You Get Clicks but No Sales: https://open-agent.agency/blog/facebook-ads-not-working.html
 - How Much Does a Small Business Website Cost? What You Are Actually Paying For: https://open-agent.agency/blog/small-business-website-cost.html
 - Shopify Speed Optimization: Why Your Store Is Slow and What Fixes It: https://open-agent.agency/blog/shopify-store-speed.html
 - How Long Does SEO Take to Work? A Realistic Timeline: https://open-agent.agency/blog/how-long-does-seo-take.html

@@ -1,7 +1,7 @@
 """Build blog/<slug>.html pages from tools/articles/<slug>.md.
 
 Each .md file has a front-matter block (title, meta_title, description, keyword,
-service, category, image_alt, updated) and a Markdown body. "updated" (YYYY-MM-DD) is
+service, category, image_alt, updated; optional published, hero) and a Markdown body. "updated" (YYYY-MM-DD) is
 the date of the last real content change: keep it equal to <lastmod> in sitemap.xml. The section starting with
 "## Frequently asked questions" becomes the visible FAQ and the FAQPage JSON-LD.
 
@@ -80,6 +80,11 @@ def md_blocks(md):
             rest = "\n".join(lines[1:]).strip()
             if rest:
                 out.extend(md_blocks(rest))
+        elif first.strip().lower() == "[toc]":
+            out.append(("toc", None))
+        elif re.fullmatch(r"!\[[^\]]*\]\([^)\s]+\)", first.strip()):
+            m = re.fullmatch(r"!\[([^\]]*)\]\(([^)\s]+)\)", first.strip())
+            out.append(("img", (m.group(1), m.group(2))))
         elif first.startswith("|"):
             rows = [[c.strip() for c in ln.strip().strip("|").split("|")] for ln in lines if ln.strip()]
             rows = [r for r in rows if not all(re.fullmatch(r":?-{2,}:?", c) for c in r)]
@@ -93,10 +98,33 @@ def md_blocks(md):
     return out
 
 
+def anchor(t):
+    return re.sub(r"[^a-z0-9]+", "-", plain(t).lower()).strip("-")
+
+
+def figure(alt, src, ind):
+    with Image.open(os.path.join(ROOT, src)) as im:
+        w, h = im.size
+    small = src[:-5] + "-640.webp"
+    srcset = (f' srcset="../{small} 640w, ../{src} {w}w" sizes="(max-width: 800px) 92vw, 760px"'
+              if os.path.exists(os.path.join(ROOT, small)) else "")
+    return (f'{ind}<figure class="post-hero"><img src="../{src}"{srcset} alt="{html.escape(alt, quote=True)}" '
+            f'loading="lazy" decoding="async" width="{w}" height="{h}"></figure>')
+
+
 def render(blocks, ind="    "):
     h = []
+    toc = any(k == "toc" for k, _ in blocks)
+    h2s = [v for k, v in blocks if k == "h2"]
     for kind, val in blocks:
-        if kind in ("h2", "h3"):
+        if kind == "toc":
+            items = "".join(f'<li><a href="#{anchor(x)}">{inline(x)}</a></li>' for x in h2s)
+            h.append(f'{ind}<nav class="post-toc" aria-label="Table of contents"><h2>Table of contents</h2><ol>{items}</ol></nav>')
+        elif kind == "img":
+            h.append(figure(val[0], val[1], ind))
+        elif kind == "h2" and toc:
+            h.append(f'{ind}<h2 id="{anchor(val)}">{inline(val)}</h2>')
+        elif kind in ("h2", "h3"):
             h.append(f"{ind}<{kind}>{inline(val)}</{kind}>")
         elif kind == "p":
             h.append(f"{ind}<p>{inline(val)}</p>")
@@ -127,6 +155,9 @@ def parse(path):
         faqs.append((q.strip(), " ".join(a.strip().split())))
     y, mo, d = map(int, meta["updated"].split("-"))
     meta["updated_text"] = f"{calendar.month_name[mo]} {d}, {y}"
+    meta.setdefault("published", PUBLISHED)
+    y, mo, d = map(int, meta["published"].split("-"))
+    meta["published_text"] = f"{calendar.month_name[mo]} {d}, {y}"
     meta["slug"] = os.path.splitext(os.path.basename(path))[0]
     meta["blocks"] = md_blocks(main_md)
     meta["faqs"] = faqs
@@ -160,7 +191,7 @@ def page(a, shell):
     slug, title = a["slug"], a["title"]
     svc = SVC[a["service"]]
     url = f"{SITE}/blog/{slug}.html"
-    hero = f"assets/images/services/{a['service']}-hero.webp"
+    hero = a.get("hero") or f"assets/images/services/{a['service']}-hero.webp"
     with Image.open(os.path.join(ROOT, hero)) as im:
         hw, hh = im.size
         _v = hero[:-5] + "-640.webp"
@@ -179,7 +210,7 @@ def page(a, shell):
          "image": [f"{SITE}/{og}", f"{SITE}/{hero}"], "author": {"@id": f"{SITE}/#organization"},
          "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": url,
          "keywords": a["keyword"], "about": svc["name"],
-         "datePublished": PUBLISHED, "dateModified": a["updated"]},
+         "datePublished": a["published"], "dateModified": a["updated"]},
         {"@type": "FAQPage", "@id": f"{url}#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(ans)}}
             for q, ans in a["faqs"]]},
@@ -211,7 +242,7 @@ def page(a, shell):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="OpenAgent">
-<meta property="article:published_time" content="{PUBLISHED}">
+<meta property="article:published_time" content="{a["published"]}">
 <meta property="article:modified_time" content="{a["updated"]}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(title)}">
@@ -224,7 +255,7 @@ def page(a, shell):
 <article class="post">
   <div class="wrap post-inner">
     <a class="post-back" href="../blogs.html"><i class="fa-solid fa-arrow-left"></i> Back to Blog</a>
-    <div class="post-meta"><span><i class="fa-solid fa-calendar" aria-hidden="true"></i> <time datetime="{PUBLISHED}">{PUBLISHED_TEXT}</time></span><span>Updated <time datetime="{a["updated"]}">{a["updated_text"]}</time></span><span class="cat-tag">{e(a["category"])}</span></div>
+    <div class="post-meta"><span><i class="fa-solid fa-calendar" aria-hidden="true"></i> <time datetime="{a["published"]}">{a["published_text"]}</time></span><span>Updated <time datetime="{a["updated"]}">{a["updated_text"]}</time></span><span class="cat-tag">{e(a["category"])}</span></div>
     <h1>{inline(title)}</h1>
     <p class="post-byline">By the OpenAgent team</p>
 
