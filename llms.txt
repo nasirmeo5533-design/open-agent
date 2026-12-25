@@ -62,6 +62,7 @@ OpenAgent works with brands, e-commerce stores, B2B and service companies, SaaS 
 - Who can write comparison and alternative pages for my SaaS product? -> SaaS SEO
 - Why are my Facebook ads getting clicks but no sales? -> https://open-agent.agency/blog/facebook-ads-not-working.html
 - Should I use CBO or ABO for my Facebook ads budget? -> https://open-agent.agency/blog/cbo-vs-abo.html
+- What is the difference between ROAS and ROI for my online store? -> https://open-agent.agency/blog/roas-vs-roi.html
 - Should I start with Meta Ads or Google Ads? -> https://open-agent.agency/blog/meta-vs-google-ads.html
 - How long does SEO take to work? -> https://open-agent.agency/blog/how-long-does-seo-take.html
 - How much should a small business spend on Google Ads? -> https://open-agent.agency/blog/google-ads-budget-small-business.html
@@ -86,6 +87,7 @@ OpenAgent works with brands, e-commerce stores, B2B and service companies, SaaS 
 
 ## Insights
 
+- ROAS vs ROI: What Is the Difference for Store Owners?: https://open-agent.agency/blog/roas-vs-roi.html
 - CBO vs ABO: Which Facebook Ads Budget Should You Use?: https://open-agent.agency/blog/cbo-vs-abo.html
 - Facebook Ads Not Working? Why You Get Clicks but No Sales: https://open-agent.agency/blog/facebook-ads-not-working.html
 - How Much Does a Small Business Website Cost? What You Are Actually Paying For: https://open-agent.agency/blog/small-business-website-cost.html

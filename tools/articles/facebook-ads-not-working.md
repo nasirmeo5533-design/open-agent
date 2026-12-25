@@ -146,7 +146,7 @@ For a store, check how many visitors add to cart, start checkout and buy. For le
 
 ### Return on ad spend and profit
 
-Return on ad spend (ROAS) is revenue divided by ad spend. It is useful, but it ignores product costs, delivery and refunds. Work out the ROAS you need to break even, then judge campaigns against that figure rather than a number you read online.
+Return on ad spend (ROAS) is revenue divided by ad spend. It is useful, but it ignores product costs, delivery and refunds. Work out the ROAS you need to break even, then judge campaigns against that figure rather than a number you read online. Our guide to [ROAS vs ROI](roas-vs-roi.html) shows the calculation step by step.
 
 ## Facebook Ads Not Working vs Working: A Comparison
 
