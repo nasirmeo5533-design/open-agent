@@ -5,7 +5,7 @@ description: What the Meta Conversions API (CAPI) is, how it differs from the pi
 keyword: meta conversions api
 service: meta-ads
 category: Meta Ads
-updated: 2026-12-12
+updated: 2026-12-25
 image_alt: Hand holding a phone below a large social media like notification, representing ad conversions
 ---
 If your Facebook and Instagram ads report fewer sales than your store actually made, you are not alone. Browser privacy settings, ad blockers and app tracking rules all stop some conversions from reaching Meta through the pixel. The **Meta Conversions API** (often called CAPI) closes much of that gap by sending conversion events from your server as well.
@@ -25,7 +25,7 @@ The Meta pixel runs in the visitor's browser. That makes it vulnerable to:
 - **App Tracking Transparency on iPhone,** which lets users opt out of tracking across apps.
 - **Pages that close or redirect** before the pixel fires.
 
-When conversions go missing, two things happen. Your reports under-count results, so campaigns look worse than they are. And Meta's delivery system optimises on less data, so it finds fewer of the right people.
+When conversions go missing, two things happen. Your reports under-count results, so campaigns look worse than they are. And Meta's delivery system optimises on less data, so it finds fewer of the right people. It matters even more if you let Meta split one budget between your ad sets, a setup we explain in [CBO vs ABO](cbo-vs-abo.html).
 
 ## What the Meta Conversions API does
 

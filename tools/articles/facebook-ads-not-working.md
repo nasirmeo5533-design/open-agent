@@ -6,7 +6,7 @@ keyword: facebook ads not working
 service: meta-ads
 category: Meta Ads
 published: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-25
 hero: assets/images/blog/facebook-ads-not-working.webp
 image_alt: Small business owner holding his head in his hands at a laptop, worried about ads that bring no sales
 ---
@@ -62,7 +62,7 @@ The Conversions API sends the same events from your server, so Meta sees more of
 
 ### The learning phase and attribution windows
 
-Every new ad set goes through a learning phase. Meta's documentation says an ad set usually needs about 50 optimisation events within seven days to exit it, as [Jon Loomer notes in his breakdown of the learning phase](https://www.jonloomer.com/learning-phase/). Results swing during this time, and editing the ad set every day keeps restarting it.
+Every new ad set goes through a learning phase. Meta's documentation says an ad set usually needs about 50 optimisation events within seven days to exit it, as [Jon Loomer notes in his breakdown of the learning phase](https://www.jonloomer.com/learning-phase/). Results swing during this time, and editing the ad set every day keeps restarting it. Splitting a small budget across many ad sets makes this harder, and our guide to [CBO vs ABO](cbo-vs-abo.html) shows how to choose between one campaign budget and separate ad set budgets.
 
 Attribution matters too. Meta credits a sale to an ad only within a set window after the click or view. On January 12, 2026, Meta stopped returning the 7-day view and 28-day view windows in its Ads Insights API, as announced on the [Meta for Developers blog](https://developers.facebook.com/blog/post/2025/10/16/ads-insights-api-metric-availability-updates/). If a report or dashboard still asks for those windows, it may show fewer conversions than before without any warning. Compare Ads Manager with your store or CRM before you decide anything.
 

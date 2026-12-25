@@ -1,5 +1,13 @@
 [
  {
+  "slug": "cbo-vs-abo",
+  "title": "CBO vs ABO: Which Facebook Ads Budget Should You Use?",
+  "description": "CBO vs ABO explained simply: what each Facebook ads budget does, when to use it, how 20% budget sharing works, and a test budget you can work out yourself.",
+  "service": "meta-ads",
+  "category": "Meta Ads",
+  "image_alt": "Diagram comparing CBO, where one $60 campaign budget is split unevenly across three ad sets, with ABO, where each ad set has its own $20 budget"
+ },
+ {
   "slug": "chatgpt-ads-explained",
   "title": "ChatGPT Ads Explained: How Advertising in ChatGPT Works",
   "description": "How ChatGPT ads work in 2026: why OpenAI added them, where they appear, CPM and CPC buying, what advertisers can't see, and who should test them.",
