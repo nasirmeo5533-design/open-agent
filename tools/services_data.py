@@ -86,6 +86,52 @@ SERVICES = [
         ],
     },
     {
+        "slug": "shopify-seo",
+        "name": "Shopify SEO Services",
+        "short": "your Shopify SEO",
+        "nav": "Shopify SEO",
+        "icon": "fa-solid fa-store",
+        "title": "Shopify SEO Services for Growing Stores | OpenAgent",
+        "desc": "Shopify SEO services for growing stores: collection and product page SEO, technical fixes and buying guides, with a written scope before work starts.",
+        "answer": ("What are Shopify SEO services?", ["Shopify SEO services help a Shopify store show up on Google when people search for the products it sells. The work covers collection and product pages, the way Shopify builds its URLs, theme and app speed, structured data, and content that answers buying questions.", "At OpenAgent, the SEO specialist on my team starts with your collection pages, because they usually match the searches shoppers make before they have picked a product. Next come best-selling products and technical fixes. When a fix needs theme code, our Shopify specialist handles it, so you don't get a list of problems with nobody to fix them."]),
+        "h1": "Shopify SEO Services <strong>That Help Shoppers Find You.</strong>",
+        "kicker": "Collections, products, speed and content",
+        "lede": "If most of your sales depend on ads, every order has a cost before it ships. My team improves the collection pages, product pages and technical setup of your Shopify store so more shoppers can find you through search.",
+        "problem_h": "Is Your Shopify Store Hard to Find on Google?",
+        "problem_sub": "A good-looking store can still be almost invisible in search.",
+        "problem_p": "Many Shopify stores have collections with a one-word title and no text, product descriptions copied from the supplier, and apps that slow every page. Google can crawl the store, but it finds little reason to rank it. We find what is holding your store back and fix the most valuable pages first.",
+        "issues": ["Collection pages with no useful text", "Internal links to duplicate product URLs", "Supplier descriptions used by other stores", "Too many apps slowing the store down", "Traffic lost after moving to Shopify"],
+        "promise": "You will know which pages we are working on, which search each one targets and why it matters to your sales.",
+        "core_h": "SEO Built Around How Shopify Works",
+        "core_p": "Shopify decides parts of your store's structure for you, so general SEO advice does not always fit. We work with those rules and put the effort into the pages most likely to bring buyers.",
+        "core": [("Shopify SEO Audit", "Theme, apps, URLs, indexing and content checked, with fixes ranked by impact."), ("Keyword Map", "One clear target search for each important collection and product."), ("Collection Page SEO", "Titles, headings, buying advice and links that match how shoppers search."), ("Product Page SEO", "Original descriptions, image alt text and answers to common buyer questions."), ("Technical Fixes", "Duplicate URLs, redirects, broken links and slow theme or app code."), ("Product Schema", "Structured data for price, stock and reviews, checked for errors."), ("Buying Guides", "Helpful articles that lead readers to the right collection."), ("Monthly Report", "Organic clicks, sales and page changes explained in plain English.")],
+        "compare": {
+            "h": "What Shopify Handles, and What Still Needs Work",
+            "p": "Shopify gives you a solid starting point for SEO. It does not choose your keywords, write your pages or keep your apps under control.",
+            "cols": [
+                ("Shopify handles", "check", ["Creates your sitemap and robots.txt file", "Provides canonical tags for themes to use", "Tells search engines not to crawl many filtered collection pages", "Hosts your store on a secure connection"]),
+                ("We work on", "bullseye", ["Collections matched to real searches", "Product links that use one main address", "Speed lost to apps and heavy theme sections", "Redirects for renamed or deleted pages", "Content that gives Google a reason to rank you"]),
+            ],
+            "note": 'Want to check your own store first? Read our guides to <a href="../blog/ecommerce-category-page-seo.html">collection page SEO</a> and <a href="../blog/shopify-store-speed.html">Shopify store speed</a>. If your theme needs bigger changes, see our <a href="shopify-development.html">Shopify development service</a>.',
+        },
+        "steps": {
+            "h": "What Happens in the First 90 Days",
+            "p": "The exact plan depends on your store, but this is the usual order of work.",
+            "items": [("magnifying-glass-chart", "Weeks 1 to 2: Audit", "We review your store, Search Console data and competitors, then agree the priority pages with you."), ("bullseye", "Weeks 3 to 4: Fix", "We fix the technical problems that affect the most pages and set up reporting."), ("store", "Month 2: Collections", "We improve your main collections and best-selling products, one target search at a time."), ("book-open", "Month 3: Content", "We publish buying guides, strengthen internal links and review the first results with you.")],
+        },
+        "fit": {
+            "h": "Is Shopify SEO Right for Your Store?",
+            "p": "SEO is a longer-term channel. It is better to know that before you spend money on it.",
+            "cols": [
+                ("A good fit if", "check", ["Your products already sell through ads, social media or repeat customers", "People search Google for the kind of products you sell", "You can give SEO at least six months", "You want to rely less on paid ads over time"]),
+                ("Not the right time if", "xmark", ["You need sales this week", "You have not tested whether your product sells", "You want a guaranteed number one ranking", "Your product range changes completely every few weeks"]),
+            ],
+            "note": 'If you need sales sooner, paid ads are usually the better first step. See our <a href="google-ads.html">Google Ads</a> and <a href="meta-ads.html">Meta Ads</a> services.',
+        },
+        "industries": ["Fashion & Apparel", "Beauty & Fragrance", "Home & Furniture", "Health & Supplements", "Food & Beverage", "Niche & Specialty Stores"],
+        "faq": [("How much do Shopify SEO services cost?", "It depends on the size of your store, its current condition and how competitive your products are. A one-time audit costs less than monthly work across hundreds of products. After a short call you get a written quote with a fixed scope."), ("How long does Shopify SEO take?", "As a rough guide, expect early signs within three months and clearer results in six to twelve. An established store with technical problems can move faster than a new store with no history."), ("Is Shopify good for SEO?", "Yes. It covers many of the technical basics, such as sitemaps and secure hosting. The limits are mostly fixed URL paths like /products/ and /collections/, plus speed problems caused by apps. Neither stops a well-run store from ranking."), ("Is a Shopify SEO app enough?", "An app can help with small jobs such as image alt text or finding broken links. It cannot decide which searches matter to your business or make your collection pages more useful than a competitor's."), ("Should I hire a Shopify SEO expert or an agency?", "A solo expert gives you direct contact, while an agency can cover more kinds of work. OpenAgent sits between the two: you deal with me directly, and a small team handles SEO and Shopify development."), ("Can you help if I lost traffic after moving to Shopify?", "Yes. We compare your old and new URLs, look for missing redirects and lost content, and fix the pages that brought the most traffic first. How much returns depends on what changed and how long ago."), ("Do you guarantee first-page rankings?", "No. Nobody controls Google's results, so be careful with anyone who promises them. You get a clear plan, the agreed work and honest reporting.")],
+    },
+    {
         "slug": "search-engine-optimization",
         "name": "Search Engine Optimization",
         "short": "your SEO",
@@ -202,11 +248,11 @@ SERVICES = [
         "short": "your store's SEO",
         "nav": "Ecommerce SEO",
         "icon": "fa-solid fa-cart-shopping",
-        "title": "Ecommerce SEO Services for Shopify & WooCommerce | OpenAgent",
+        "title": "Ecommerce SEO Services for Online Stores | OpenAgent",
         "desc": 'Ecommerce SEO for online stores: category and product page optimization, technical fixes and content that helps shoppers find your products on Google.',
-        "answer": ('What is ecommerce SEO?', ['Ecommerce SEO is search engine optimization built for online stores. It focuses on helping category and product pages rank for the searches shoppers make before they buy, while fixing the technical problems stores often have, such as duplicate pages from filters, slow loading and thin product descriptions.', 'At OpenAgent, the SEO specialist on my team starts with your category pages, because they usually match the broad searches with the most buying intent. Work then moves to product page copy, structured data, internal links and site speed. It suits Shopify, WooCommerce and other platforms, and reports show organic revenue, not just traffic, so you can see what the work is worth.']),
+        "answer": ('What is ecommerce SEO?', ['Ecommerce SEO is search engine optimization built for online stores. It focuses on helping category and product pages rank for the searches shoppers make before they buy, while fixing the technical problems stores often have, such as duplicate pages from filters, slow loading and thin product descriptions.', 'At OpenAgent, the SEO specialist on my team starts with your category pages, because they usually match the broad searches with the most buying intent. Work then moves to product page copy, structured data, internal links and site speed. It suits WooCommerce, custom stores and other platforms, and reports show organic revenue, not just traffic, so you can see what the work is worth.']),
         "h1": "Ecommerce SEO <strong>That Grows Organic Sales.</strong>",
-        "kicker": "Shopify, WooCommerce and custom stores",
+        "kicker": "WooCommerce, custom stores and other platforms",
         "lede": "Organic search can become one of your most profitable sales channels. My team optimizes product pages, category pages and the technical setup of your store so shoppers find your products without paying for every click.",
         "problem_h": "Is Your Store Invisible in Search?",
         "problem_sub": "Relying only on paid ads makes every sale more expensive.",
@@ -221,13 +267,13 @@ SERVICES = [
             ("Category Page SEO", "Strong category pages that target high-intent searches."),
             ("Technical Fixes", "Duplicate content, canonicals, speed and indexing."),
             ("Product Schema", "Rich results with price, stock and review data."),
-            ("Shopify & WooCommerce SEO", "Platform-specific setup and fixes."),
+            ("Platform Setup & Fixes", "Work adapted to WooCommerce, custom stores and other platforms."),
             ("Content & Buying Guides", "Articles that bring shoppers into your categories."),
             ("Sales-Focused Reporting", "Organic traffic, revenue and top pages tracked monthly."),
         ],
         "industries": ["Fashion & Apparel", "Beauty & Skincare", "Home & Furniture", "Health & Supplements", "Electronics & Accessories", "Niche & Specialty Stores"],
         "faq": [
-            ("Which platforms do you work with?", "Shopify, WooCommerce and most other major platforms. The approach adapts to what your platform allows."),
+            ("Which platforms do you work with?", "WooCommerce, custom stores and most other major platforms. For Shopify stores we have a separate Shopify SEO service, because Shopify has its own rules for URLs, themes and apps."),
             ("How long until organic sales grow?", "Usually 3 to 6 months for meaningful movement, depending on competition, catalog size and your starting point."),
             ("Do you write product descriptions?", "Yes, where the scope includes it. Priority goes to best-sellers and high-potential products first."),
             ("Can SEO replace my paid ads?", "Over time it can reduce dependence on them. Most stores do best with both working together."),
@@ -579,6 +625,23 @@ IMAGES = {
             "alt": "Laptop on a table outdoors",
             "w": 1200,
             "h": 822
+        }
+    },
+    "shopify-seo": {
+        "hero": {
+            "alt": "Diagram of the path from a Google search to a Shopify collection page to a product page",
+            "w": 1200,
+            "h": 675
+        },
+        "problem": {
+            "alt": "Example of one Shopify product with two web addresses, with the shorter /products/ address marked as the main one",
+            "w": 1200,
+            "h": 900
+        },
+        "core": {
+            "alt": "Order of Shopify SEO work: collections first, then best-selling products, then buying guides",
+            "w": 1200,
+            "h": 750
         }
     },
     "ecommerce-seo": {

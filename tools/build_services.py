@@ -34,6 +34,7 @@ PORTFOLIO_SLUGS = {"meta-ads", "social-media-marketing"}
 READING = {
     "website-development": [('How Much Does a Small Business Website Cost? What You Are Actually Paying For', 'small-business-website-cost.html')],
     "shopify-development": [('Shopify Speed Optimization: Why Your Store Is Slow and What Fixes It', 'shopify-store-speed.html'), ('How Much Does a Small Business Website Cost? What You Are Actually Paying For', 'small-business-website-cost.html'), ('Ecommerce Category Page SEO: Why Collection Pages Often Outrank Products', 'ecommerce-category-page-seo.html'), ('Meta Conversions API: What It Is and Why Your Facebook Ads Need It', 'meta-conversions-api.html'), ("TikTok Shop vs TikTok Ads: What's the Difference and Which Is Better?", 'tiktok-shop-vs-tiktok-ads.html')],
+    "shopify-seo": [('Ecommerce Category Page SEO: Why Collection Pages Often Outrank Products', 'ecommerce-category-page-seo.html'), ('Shopify Speed Optimization: Why Your Store Is Slow and What Fixes It', 'shopify-store-speed.html'), ('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html'), ('ROAS vs ROI: What Is the Difference for Store Owners?', 'roas-vs-roi.html')],
     "search-engine-optimization": [('How Long Does SEO Take to Work? A Realistic Timeline', 'how-long-does-seo-take.html'), ('Ecommerce Category Page SEO: Why Collection Pages Often Outrank Products', 'ecommerce-category-page-seo.html'), ('ChatGPT Ads Explained: How Advertising in ChatGPT Works', 'chatgpt-ads-explained.html')],
     "social-media-marketing": [('Should You Outsource Social Media Management? What to Keep In-House', 'outsource-social-media-management.html'), ('How Often Should a Business Post on Social Media?', 'social-media-posting-frequency.html'), ("TikTok Shop vs TikTok Ads: What's the Difference and Which Is Better?", 'tiktok-shop-vs-tiktok-ads.html')],
     "google-ads": [('ROAS vs ROI: What Is the Difference for Store Owners?', 'roas-vs-roi.html'), ('How Much Should a Small Business Spend on Google Ads?', 'google-ads-budget-small-business.html'), ('Meta Ads vs Google Ads: How to Choose for Your Business', 'meta-vs-google-ads.html'), ('ChatGPT Ads Explained: How Advertising in ChatGPT Works', 'chatgpt-ads-explained.html')],
@@ -49,11 +50,12 @@ READING = {
 # so every service gets contextual links (the old SERVICES[:6] never linked the last six).
 RELATED = {
     "website-development": ["shopify-development", "search-engine-optimization", "lead-generation", "google-ads", "saas-marketing", "ecommerce-seo"],
-    "shopify-development": ["ecommerce-seo", "website-development", "meta-ads", "google-ads", "tiktok-marketing", "social-media-marketing"],
-    "search-engine-optimization": ["ecommerce-seo", "saas-seo", "chatgpt-ads", "website-development", "google-ads", "lead-generation"],
+    "shopify-development": ["shopify-seo", "website-development", "meta-ads", "google-ads", "tiktok-marketing", "social-media-marketing"],
+    "shopify-seo": ["shopify-development", "ecommerce-seo", "search-engine-optimization", "google-ads", "meta-ads", "tiktok-marketing"],
+    "search-engine-optimization": ["shopify-seo", "ecommerce-seo", "saas-seo", "chatgpt-ads", "website-development", "google-ads"],
     "social-media-marketing": ["meta-ads", "tiktok-marketing", "lead-generation", "google-ads", "shopify-development", "chatgpt-ads"],
     "google-ads": ["meta-ads", "lead-generation", "chatgpt-ads", "search-engine-optimization", "saas-marketing", "tiktok-marketing"],
-    "ecommerce-seo": ["shopify-development", "search-engine-optimization", "google-ads", "meta-ads", "tiktok-marketing", "website-development"],
+    "ecommerce-seo": ["shopify-seo", "shopify-development", "search-engine-optimization", "google-ads", "meta-ads", "website-development"],
     "meta-ads": ["google-ads", "tiktok-marketing", "social-media-marketing", "lead-generation", "shopify-development", "chatgpt-ads"],
     "tiktok-marketing": ["meta-ads", "social-media-marketing", "shopify-development", "google-ads", "lead-generation", "ecommerce-seo"],
     "chatgpt-ads": ["google-ads", "search-engine-optimization", "saas-marketing", "meta-ads", "lead-generation", "saas-seo"],
@@ -157,6 +159,7 @@ HERO_VIDEO = {
     },
     "ecommerce-seo": None,  # same SEO video, filled in below
     "saas-seo": None,
+    "shopify-seo": None,
     "google-ads": {
         "src": "google-ads.mp4",
         "poster": "google-ads-poster.webp",
@@ -167,8 +170,8 @@ HERO_VIDEO = {
     },
 }
 
-# E-commerce SEO and SaaS SEO reuse the SEO video.
-for _s in ("ecommerce-seo", "saas-seo"):
+# E-commerce SEO, SaaS SEO and Shopify SEO reuse the SEO video.
+for _s in ("ecommerce-seo", "saas-seo", "shopify-seo"):
     HERO_VIDEO[_s] = HERO_VIDEO["search-engine-optimization"]
 # SaaS Marketing reuses the Google Ads video.
 HERO_VIDEO["saas-marketing"] = HERO_VIDEO["google-ads"]
@@ -200,6 +203,40 @@ def media(icon, label, extra="", slug=None):
                 f'width="{img["w"]}" height="{img["h"]}"{pos} {load} decoding="async"></figure>')
     return (f'<figure class="sv-media {extra}" data-img-slot="{esc(label)}">'
             f'<i class="{icon}" aria-hidden="true"></i></figure>')
+
+
+def two_lists(c, tint=False):
+    """Optional section: heading, intro, two icon lists and a note. The note may contain links (HTML)."""
+    cols = "".join(
+        f'<div class="rv" data-delay="{n}"><h3 class="sv-issues-h" style="margin-top:0">{text(h)}</h3><ul class="sv-issues">'
+        + "".join(f'<li><i class="fa-solid fa-{ic}" aria-hidden="true"{BAD if ic == "xmark" else ""}></i>{text(i)}</li>' for i in items)
+        + "</ul></div>" for n, (h, ic, items) in enumerate(c["cols"]))
+    return f"""<section class="section{" tint" if tint else ""} sv-lists">
+  <div class="wrap">
+    <div class="section-head rv"><h2>{text(c["h"])}</h2><p>{text(c["p"])}</p></div>
+    <div class="sv-problem-grid">{cols}</div>
+    <p class="sv-reading">{c["note"]}</p>
+  </div>
+</section>
+
+"""
+
+
+BAD = ' style="color:#B3123B"'
+
+
+def steps(c):
+    """Optional section: up to four step cards."""
+    cards = "".join(f'<article class="sv-why-card rv" data-delay="{n}"><span class="sv-why-ic"><i class="fa-solid fa-{ic}" aria-hidden="true"></i></span><h3>{text(t)}</h3><p>{text(d)}</p></article>'
+                    for n, (ic, t, d) in enumerate(c["items"]))
+    return f"""<section class="section sv-steps">
+  <div class="wrap">
+    <div class="section-head rv"><h2>{text(c["h"])}</h2><p>{text(c["p"])}</p></div>
+    <div class="sv-why-grid">{cards}</div>
+  </div>
+</section>
+
+"""
 
 
 def page(s):
@@ -275,6 +312,10 @@ def page(s):
     others = [BY_SLUG[r] for r in RELATED[slug]]
     more = "".join(f'<a class="sv-more-card" href="{o["slug"]}.html"><i class="{o["icon"]}" aria-hidden="true"></i><span>{text(o["nav"])}</span><i class="fa-solid fa-arrow-right sv-more-arrow" aria-hidden="true"></i></a>' for o in others)
 
+    # Optional sections (only services that define them in services_data.py get them).
+    extra = (two_lists(s["compare"], tint=True) if s.get("compare") else "") + (steps(s["steps"]) if s.get("steps") else "")
+    fit = two_lists(s["fit"]) if s.get("fit") else ""
+
     main = f"""<main id="main-content" class="sv-page">
 <section class="sv-hero">
   <div class="wrap sv-hero-grid">
@@ -340,7 +381,7 @@ def page(s):
   </div>
 </section>
 
-<section class="section tint sv-industries">
+{extra}<section class="section tint sv-industries">
   <div class="wrap sv-ind-grid">
     <div class="sv-ind-copy rv">
       <h2>Industries We Work With</h2>
@@ -351,7 +392,7 @@ def page(s):
   </div>
 </section>
 
-<section class="section sv-why">
+{fit}<section class="section sv-why">
   <div class="wrap">
     <div class="section-head rv"><h2>Why OpenAgent?</h2><p>What working with me on {text(s["short"])} looks like.</p></div>
     <div class="sv-why-grid">{whys}</div>

@@ -17,8 +17,8 @@ Open <http://localhost:8080>. There is no install or build step for the site its
 |---|---|
 | `index.html` | Homepage |
 | `about.html` | About the founder and the team |
-| `services.html` | Overview of all 12 services |
-| `services/<slug>.html` | 12 service pages (generated, see below) |
+| `services.html` | Overview of all 13 services |
+| `services/<slug>.html` | 13 service pages (generated, see below) |
 | `portfolio.html` | Social media results and client baseline screenshots |
 | `blogs.html`, `blog/*.html` | Insights listing and 14 articles (12 generated from `tools/articles/*.md`) |
 | `contact.html` | Contact page with a WhatsApp hand-off form |
@@ -59,7 +59,7 @@ email clicks and form sends are sent to GA4 as `generate_lead` with `method` = w
 
 ## Editing the service pages
 
-The 12 service pages, the services lists in every menu and footer, the redirect pages and the
+The 13 service pages, the services lists in every menu and footer, the redirect pages and the
 service URLs in `sitemap.xml` are generated:
 
 1. Edit the copy in `tools/services_data.py`.

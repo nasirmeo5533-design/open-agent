@@ -5,7 +5,7 @@ description: How long SEO takes to show results, what happens in the first month
 keyword: how long does SEO take
 service: search-engine-optimization
 category: SEO
-updated: 2026-12-12
+updated: 2026-12-26
 image_alt: Laptop showing traffic charts used to track how long SEO takes to work
 ---
 "How long does SEO take?" is the question every business owner asks before paying for it, and the most common answer is "it depends". That is true, but it is not useful. This guide gives a realistic timeline, explains what actually happens in each phase, and shows which factors make SEO faster or slower for your site.
@@ -97,7 +97,7 @@ For most businesses that sell to people who search before buying, yes. Paid ads 
 
 So, how long does SEO take? As a rough guide, expect early signs within three months, meaningful results within six to twelve, and compounding returns after that. The speed depends on your site's history, your competition, technical health and how consistently the work continues.
 
-If you want a realistic plan for your site and market, our [SEO service](../services/search-engine-optimization.html) starts with an audit and a written scope. For online stores, see our guide to [ecommerce category page SEO](ecommerce-category-page-seo.html).
+If you want a realistic plan for your site and market, our [SEO service](../services/search-engine-optimization.html) starts with an audit and a written scope. If you run a Shopify store, see our [Shopify SEO services](../services/shopify-seo.html). For any online store, read our guide to [ecommerce category page SEO](ecommerce-category-page-seo.html).
 
 ## Frequently asked questions
 

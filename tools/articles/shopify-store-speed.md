@@ -5,7 +5,7 @@ description: Why Shopify stores slow down, how to read Shopify's speed report, a
 keyword: shopify speed optimization
 service: shopify-development
 category: Shopify Development
-updated: 2026-12-12
+updated: 2026-12-26
 image_alt: Clothing store owner working on her Shopify store on a laptop in her shop
 ---
 Shopify hosts your store on a fast global network, so a slow Shopify store is rarely a server problem. It is almost always something added on top: apps, oversized images, heavy theme features and third-party scripts. The good news is that **Shopify speed optimization** usually means removing and tidying, not rebuilding.
@@ -102,7 +102,7 @@ For SEO, speed helps but rarely decides. Google uses [page experience](https://d
 
 Most Shopify speed problems come from things added over time, so Shopify speed optimization is mostly careful removal. Measure with real-user data, remove apps and scripts that do not earn their place, simplify the first screen, and keep images under control. Then measure again.
 
-If you would rather have someone do the audit and the cleanup, our [Shopify development service](../services/shopify-development.html) covers speed fixes, app cleanup and theme work. If your product pages also need to rank, see our guide to [ecommerce category page SEO](ecommerce-category-page-seo.html).
+If you would rather have someone do the audit and the cleanup, our [Shopify development service](../services/shopify-development.html) covers speed fixes, app cleanup and theme work. If your products and collections also need to rank, our [Shopify SEO services](../services/shopify-seo.html) can help, or you can start with our guide to [ecommerce category page SEO](ecommerce-category-page-seo.html).
 
 ## Frequently asked questions
 

@@ -5,7 +5,7 @@ description: Ecommerce category page SEO: a checklist, Shopify collection page t
 keyword: ecommerce category page SEO
 service: ecommerce-seo
 category: Ecommerce SEO
-updated: 2026-12-12
+updated: 2026-12-26
 image_alt: Ecommerce store owner checking an order on her phone beside packed parcels
 ---
 When store owners think about SEO, they usually think about product pages. But for many searches, the page Google ranks is a category page: "women's running shoes", "oak dining tables", "vegan protein powder". Shoppers searching broad terms want to compare options, and a category page shows them options. That is why **ecommerce category page SEO** is often the biggest opportunity an online store has.
@@ -150,7 +150,7 @@ In Google Search Console, filter the Performance report to your /collections/ or
 
 For most online stores, ecommerce category page SEO is where effort pays off fastest. Give each category one clear target, a useful introduction, real buying guidance, good internal links and controlled filters.
 
-If you want an audit of your store's categories and filters, our [ecommerce SEO service](../services/ecommerce-seo.html) covers Shopify and WooCommerce. If your collection templates need rebuilding, our [Shopify development](../services/shopify-development.html) team can set them up for SEO. If your store also feels slow, start with [why Shopify stores slow down](shopify-store-speed.html), and for realistic expectations read [how long SEO takes to work](how-long-does-seo-take.html).
+If you want an audit of your store's categories and filters, our [Shopify SEO services](../services/shopify-seo.html) cover Shopify stores, and our [ecommerce SEO service](../services/ecommerce-seo.html) covers WooCommerce and other platforms. If your collection templates need rebuilding, our [Shopify development](../services/shopify-development.html) team can set them up for SEO. If your store also feels slow, start with [why Shopify stores slow down](shopify-store-speed.html), and for realistic expectations read [how long SEO takes to work](how-long-does-seo-take.html).
 
 ## Frequently asked questions
 
