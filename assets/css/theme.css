@@ -714,3 +714,12 @@
    the glyph in ::before. --fa and --fa-w come from icons.css. */
 :root:root body :is(.sv-trust, .check-list) :is(.fa-solid, .fa-regular, .fa-brands) { -webkit-mask: none; mask: none; }
 :root:root body :is(.sv-trust, .check-list) :is(.fa-solid, .fa-regular, .fa-brands)::before { content: ""; display: inline-block; vertical-align: top; width: var(--fa-w, 1em); height: 1em; background-color: currentColor; -webkit-mask: var(--fa) center/contain no-repeat; mask: var(--fa) center/contain no-repeat; }
+
+/* ---------- Visual fixes 2026-12-28 ---------- */
+/* centred headings and intros have a max-width, so centre the box as well as the text */
+:root:root body .section-head:not(.left):not(.section-head--row) :is(h2, p) { margin-left: auto; margin-right: auto; }
+:root:root body.portfolio .hero-inner :is(h1, p.lede) { margin-left: auto; margin-right: auto; }
+/* back-to-top sits above the WhatsApp button (56px), centred on it, never on top of it */
+:root:root body .to-top { right: calc(clamp(16px, 3vw, 32px) + 6px); bottom: calc(clamp(16px, 3vw, 32px) + 68px); }
+/* the closed mobile menu waits off-screen: no shadow until it opens */
+:root:root body .offcanvas:not(.open) { box-shadow: none; }
